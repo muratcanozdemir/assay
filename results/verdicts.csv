@@ -1,0 +1,609 @@
+metric,dataset,split,modality,regime,cg_mean,cg_sem,ms_mean,ms_sem,vs_ms,competitor,comp_mean,comp_sem,vs_comp,report_mark
+pearson_delta,Tahoe-100M,Unseen pert./cell,chemical,seen-perturbation,0.759,0.012,0.564,0.01,better,Rhaist,0.654,0.018,better,***
+pearson_delta,Tahoe-100M,Unseen pert.,chemical,other,0.561,0.018,0.265,0.013,better,TxPert,0.398,0.023,better,***
+pearson_delta,Tahoe-100M,Unseen mechanism,chemical,other,0.556,0.014,0.293,0.011,better,TxPert,0.454,0.016,better,***
+pearson_delta,Tahoe-100M,Unseen cell line,chemical,seen-perturbation,0.734,0.011,0.594,0.012,better,Rhaist,0.699,0.013,overlap,***
+pearson_delta,EmeraldBay,Unseen pert./cell,chemical,seen-perturbation,0.483,0.017,0.3,0.019,better,Rhaist,0.312,0.021,better,***
+pearson_delta,EmeraldBay,Unseen pert.,chemical,other,0.246,0.011,0.046,0.01,better,TxPert,0.16,0.012,better,***
+pearson_delta,EmeraldBay,Unseen mechanism,chemical,other,0.336,0.016,0.084,0.013,better,TxPert,0.282,0.018,overlap,**
+pearson_delta,EmeraldBay,Unseen cell line,chemical,seen-perturbation,0.433,0.015,0.252,0.016,better,Rhaist,0.253,0.021,better,***
+pearson_delta,SciPlex,Unseen pert./cell,chemical,seen-perturbation,0.229,0.02,0.082,0.011,better,SE600M,0.069,0.009,better,***
+pearson_delta,SciPlex,Unseen pert.,chemical,other,0.276,0.018,0.088,0.009,better,TxPert,0.072,0.007,better,***
+pearson_delta,SciPlex,Unseen mechanism,chemical,other,0.236,0.037,0.091,0.019,better,TxPert,0.074,0.014,better,***
+pearson_delta,L1000,Unseen pert./cell,chemical,seen-perturbation,0.375,0.008,0.267,0.006,better,Rhaist,0.392,0.009,overlap,ns
+pearson_delta,L1000,Unseen pert.,chemical,other,0.337,0.01,0.146,0.007,better,TxPert,0.167,0.007,better,***
+pearson_delta,L1000,Unseen cell line,chemical,seen-perturbation,0.146,0.012,0.128,0.008,overlap,Rhaist,0.135,0.012,overlap,***
+pearson_delta,Nadig/Repl.,HepG2,genetic,other,0.569,0.013,0.481,0.01,better,GEARS,0.388,0.01,better,***
+pearson_delta,Nadig/Repl.,Jurkat,genetic,other,0.448,0.018,0.348,0.01,better,TxPert,0.26,0.011,better,***
+pearson_delta,Nadig/Repl.,K562,genetic,other,0.453,0.016,0.337,0.009,better,GEARS,0.253,0.012,better,***
+pearson_delta,Nadig/Repl.,RPE1,genetic,other,0.605,0.016,0.557,0.011,overlap,GEARS,0.42,0.012,better,***
+pearson_delta,VCC,Unseen gene KD,genetic,other,0.156,0.016,0.108,0.008,better,GEARS,0.052,0.006,better,***
+pearson_delta,Norman,Both genes seen,genetic,other,0.74,0.022,0.529,0.036,better,TxPert,0.467,0.043,better,***
+pearson_delta,Norman,One gene seen,genetic,other,0.493,0.02,0.454,0.015,overlap,GEARS,0.381,0.019,better,***
+pearson_delta,Norman,Both genes unseen,genetic,other,0.55,0.025,0.492,0.03,overlap,GEARS,0.471,0.031,overlap,**
+pearson_delta,Parse PBMC,Unseen pert./cell,cytokine,seen-perturbation,0.295,0.013,0.201,0.009,better,Rhaist,0.334,0.019,overlap,ns
+pearson_delta,Parse PBMC,Unseen pert.,cytokine,other,0.156,0.012,0.06,0.005,better,TxPert,0.081,0.008,better,***
+pearson_delta,Parse PBMC,Unseen donor,cytokine,seen-perturbation,0.2,0.017,0.159,0.01,overlap,Rhaist,0.2,0.016,overlap,ns
+pearson_delta,Parse PBMC,Unseen cell type,cytokine,seen-perturbation,0.293,0.015,0.21,0.01,better,Rhaist,0.248,0.015,overlap,***
+pearson_delta,Dong PBMC,Unseen pert./cell,cytokine,seen-perturbation,0.558,0.095,0.391,0.08,overlap,TxPert,0.462,0.081,overlap,*
+pearson_delta,Dong PBMC,Unseen pert.,cytokine,other,0.474,0.063,0.345,0.04,overlap,TxPert,0.353,0.027,overlap,ns
+pearson_delta,Dong PBMC,Unseen donor,cytokine,seen-perturbation,0.582,0.048,0.469,0.039,overlap,Rhaist,0.536,0.052,overlap,*
+pearson_delta,Dong PBMC,Unseen cell type,cytokine,seen-perturbation,0.529,0.058,0.502,0.043,overlap,Rhaist,0.522,0.061,overlap,ns
+pearson_delta,TISCH2,Within study,clinical,other,0.53,0.011,0.225,0.007,better,C2S,0.24,0.007,better,***
+pearson_delta,TISCH2,Cross study,clinical,other,0.283,0.019,0.048,0.006,better,C2S,0.201,0.007,better,ns
+deg_r2 k=10,Tahoe-100M,Unseen pert./cell,chemical,seen-perturbation,0.957,0.015,0.907,0.021,overlap,TxPert,0.884,0.021,better,***
+deg_r2 k=10,Tahoe-100M,Unseen pert.,chemical,other,0.821,0.023,0.754,0.034,overlap,MLP,0.805,0.024,overlap,ns
+deg_r2 k=10,Tahoe-100M,Unseen mechanism,chemical,other,0.529,0.108,0.44,0.119,overlap,MLP,0.537,0.105,overlap,ns
+deg_r2 k=10,Tahoe-100M,Unseen cell line,chemical,seen-perturbation,0.87,0.014,0.862,0.019,overlap,Rhaist,0.852,0.019,overlap,ns
+deg_r2 k=10,EmeraldBay,Unseen pert./cell,chemical,seen-perturbation,0.875,0.023,0.88,0.051,overlap,SE600M,0.888,0.012,overlap,
+deg_r2 k=10,EmeraldBay,Unseen pert.,chemical,other,0.75,0.11,0.748,0.125,overlap,TxPert,0.722,0.114,overlap,
+deg_r2 k=10,EmeraldBay,Unseen mechanism,chemical,other,0.807,0.004,0.857,0.021,worse,TxPert,0.808,0.045,overlap,
+deg_r2 k=10,EmeraldBay,Unseen cell line,chemical,seen-perturbation,0.831,0.024,0.822,0.031,overlap,Rhaist,0.819,0.025,overlap,*
+deg_r2 k=10,SciPlex,Unseen pert./cell,chemical,seen-perturbation,0.806,0.027,0.739,0.033,overlap,Rhaist,0.749,0.032,overlap,***
+deg_r2 k=10,SciPlex,Unseen pert.,chemical,other,0.825,0.028,0.805,0.027,overlap,MLP,0.614,0.044,better,***
+deg_r2 k=10,SciPlex,Unseen mechanism,chemical,other,0.872,0.045,0.837,0.046,overlap,MLP,0.74,0.055,overlap,***
+deg_r2 k=10,L1000,Unseen pert./cell,chemical,seen-perturbation,0.631,0.01,0.491,0.012,better,Rhaist,0.597,0.012,overlap,***
+deg_r2 k=10,L1000,Unseen pert.,chemical,other,0.582,0.013,0.383,0.015,better,MLP,0.359,0.012,better,***
+deg_r2 k=10,L1000,Unseen cell line,chemical,seen-perturbation,0.382,0.024,0.352,0.025,overlap,Rhaist,0.381,0.024,overlap,***
+deg_r2 k=10,Nadig/Repl.,HepG2,genetic,other,0.883,0.013,0.778,0.023,better,TxPert,0.88,0.011,overlap,ns
+deg_r2 k=10,Nadig/Repl.,Jurkat,genetic,other,0.942,0.007,0.907,0.01,better,GEARS,0.905,0.01,better,***
+deg_r2 k=10,Nadig/Repl.,K562,genetic,other,0.939,0.009,0.908,0.01,overlap,GEARS,0.911,0.01,overlap,***
+deg_r2 k=10,Nadig/Repl.,RPE1,genetic,other,0.896,0.013,0.855,0.014,overlap,TxPert,0.874,0.015,overlap,*
+deg_r2 k=10,VCC,Unseen gene KD,genetic,other,0.694,0.028,0.648,0.03,overlap,TxPert,0.654,0.029,overlap,***
+deg_r2 k=10,Norman,Both genes seen,genetic,other,0.91,0.019,0.85,0.028,overlap,GEARS,0.798,0.03,better,***
+deg_r2 k=10,Norman,One gene seen,genetic,other,0.885,0.01,0.869,0.012,overlap,GEARS,0.833,0.016,better,***
+deg_r2 k=10,Norman,Both genes unseen,genetic,other,0.918,0.019,0.883,0.025,overlap,GEARS,0.901,0.018,overlap,ns
+deg_r2 k=10,Parse PBMC,Unseen pert./cell,cytokine,seen-perturbation,0.836,0.022,0.879,0.024,overlap,Rhaist,0.885,0.023,overlap,ns
+deg_r2 k=10,Parse PBMC,Unseen pert.,cytokine,other,0.814,0.02,0.823,0.027,overlap,C2S,0.716,0.025,better,***
+deg_r2 k=10,Parse PBMC,Unseen donor,cytokine,seen-perturbation,0.904,0.013,0.903,0.013,overlap,Rhaist,0.906,0.014,overlap,ns
+deg_r2 k=10,Parse PBMC,Unseen cell type,cytokine,seen-perturbation,0.946,0.006,0.908,0.017,overlap,Rhaist,0.913,0.018,overlap,ns
+deg_r2 k=10,Dong PBMC,Unseen pert./cell,cytokine,seen-perturbation,0.798,0.082,0.894,0.038,overlap,Tx1-3B,0.879,0.041,overlap,ns
+deg_r2 k=10,Dong PBMC,Unseen pert.,cytokine,other,0.784,0.05,0.681,0.077,overlap,MLP,0.61,0.061,overlap,ns
+deg_r2 k=10,Dong PBMC,Unseen donor,cytokine,seen-perturbation,0.881,0.025,0.9,0.033,overlap,Rhaist,0.916,0.015,overlap,ns
+deg_r2 k=10,Dong PBMC,Unseen cell type,cytokine,seen-perturbation,0.871,0.024,0.953,0.005,worse,Rhaist,0.946,0.006,worse,ns
+deg_r2 k=10,TISCH2,Within study,clinical,other,0.585,0.019,0.515,0.021,overlap,C2S,0.217,0.023,better,***
+deg_r2 k=10,TISCH2,Cross study,clinical,other,0.201,0.037,0.274,0.033,overlap,C2S,0.095,0.035,overlap,ns
+deg_r2 k=20,Tahoe-100M,Unseen pert./cell,chemical,seen-perturbation,0.964,0.011,0.93,0.013,overlap,TxPert,0.914,0.015,overlap,***
+deg_r2 k=20,Tahoe-100M,Unseen pert.,chemical,other,0.853,0.026,0.833,0.025,overlap,MLP,0.857,0.018,overlap,ns
+deg_r2 k=20,Tahoe-100M,Unseen mechanism,chemical,other,0.674,0.066,0.593,0.08,overlap,MLP,0.669,0.069,overlap,ns
+deg_r2 k=20,Tahoe-100M,Unseen cell line,chemical,seen-perturbation,0.893,0.011,0.886,0.016,overlap,Rhaist,0.881,0.014,overlap,ns
+deg_r2 k=20,EmeraldBay,Unseen pert./cell,chemical,seen-perturbation,0.892,0.025,0.893,0.045,overlap,SE600M,0.894,0.012,overlap,
+deg_r2 k=20,EmeraldBay,Unseen pert.,chemical,other,0.831,0.058,0.825,0.069,overlap,TxPert,0.798,0.078,overlap,
+deg_r2 k=20,EmeraldBay,Unseen mechanism,chemical,other,0.849,0.01,0.869,0.009,overlap,TxPert,0.827,0.045,overlap,
+deg_r2 k=20,EmeraldBay,Unseen cell line,chemical,seen-perturbation,0.865,0.018,0.878,0.017,overlap,Rhaist,0.862,0.016,overlap,*
+deg_r2 k=20,SciPlex,Unseen pert./cell,chemical,seen-perturbation,0.859,0.018,0.803,0.023,overlap,Rhaist,0.788,0.029,overlap,***
+deg_r2 k=20,SciPlex,Unseen pert.,chemical,other,0.859,0.023,0.813,0.032,overlap,MLP,0.658,0.041,better,***
+deg_r2 k=20,SciPlex,Unseen mechanism,chemical,other,0.849,0.054,0.817,0.059,overlap,MLP,0.689,0.061,overlap,***
+deg_r2 k=20,L1000,Unseen pert./cell,chemical,seen-perturbation,0.614,0.009,0.461,0.012,better,Rhaist,0.59,0.011,overlap,***
+deg_r2 k=20,L1000,Unseen pert.,chemical,other,0.574,0.012,0.376,0.014,better,MLP,0.327,0.012,better,***
+deg_r2 k=20,L1000,Unseen cell line,chemical,seen-perturbation,0.356,0.022,0.324,0.023,overlap,Rhaist,0.357,0.022,overlap,ns
+deg_r2 k=20,Nadig/Repl.,HepG2,genetic,other,0.914,0.009,0.847,0.014,better,TxPert,0.906,0.008,overlap,ns
+deg_r2 k=20,Nadig/Repl.,Jurkat,genetic,other,0.956,0.005,0.932,0.006,better,GEARS,0.928,0.006,better,***
+deg_r2 k=20,Nadig/Repl.,K562,genetic,other,0.948,0.007,0.924,0.008,overlap,GEARS,0.925,0.008,overlap,***
+deg_r2 k=20,Nadig/Repl.,RPE1,genetic,other,0.92,0.008,0.889,0.01,overlap,TxPert,0.899,0.006,overlap,***
+deg_r2 k=20,VCC,Unseen gene KD,genetic,other,0.798,0.021,0.771,0.022,overlap,TxPert,0.772,0.022,overlap,***
+deg_r2 k=20,Norman,Both genes seen,genetic,other,0.931,0.016,0.898,0.017,overlap,GEARS,0.843,0.029,overlap,***
+deg_r2 k=20,Norman,One gene seen,genetic,other,0.912,0.007,0.901,0.008,overlap,GEARS,0.875,0.01,better,***
+deg_r2 k=20,Norman,Both genes unseen,genetic,other,0.935,0.016,0.906,0.021,overlap,GEARS,0.922,0.015,overlap,*
+deg_r2 k=20,Parse PBMC,Unseen pert./cell,cytokine,seen-perturbation,0.878,0.013,0.884,0.022,overlap,Rhaist,0.923,0.01,overlap,ns
+deg_r2 k=20,Parse PBMC,Unseen pert.,cytokine,other,0.843,0.015,0.855,0.02,overlap,TxPert,0.72,0.024,better,***
+deg_r2 k=20,Parse PBMC,Unseen donor,cytokine,seen-perturbation,0.915,0.012,0.908,0.014,overlap,Rhaist,0.911,0.014,overlap,ns
+deg_r2 k=20,Parse PBMC,Unseen cell type,cytokine,seen-perturbation,0.951,0.005,0.92,0.014,overlap,Rhaist,0.923,0.015,overlap,ns
+deg_r2 k=20,Dong PBMC,Unseen pert./cell,cytokine,seen-perturbation,0.862,0.033,0.934,0.017,overlap,SE600M,0.94,0.019,overlap,ns
+deg_r2 k=20,Dong PBMC,Unseen pert.,cytokine,other,0.8,0.048,0.746,0.067,overlap,MLP,0.649,0.06,overlap,ns
+deg_r2 k=20,Dong PBMC,Unseen donor,cytokine,seen-perturbation,0.902,0.026,0.928,0.026,overlap,Rhaist,0.937,0.017,overlap,ns
+deg_r2 k=20,Dong PBMC,Unseen cell type,cytokine,seen-perturbation,0.897,0.018,0.962,0.005,worse,Rhaist,0.959,0.005,worse,ns
+deg_r2 k=20,TISCH2,Within study,clinical,other,0.648,0.018,0.586,0.018,overlap,C2S,0.278,0.021,better,***
+deg_r2 k=20,TISCH2,Cross study,clinical,other,0.222,0.036,0.325,0.029,overlap,C2S,0.18,0.03,overlap,ns
+deg_r2 k=50,Tahoe-100M,Unseen pert./cell,chemical,seen-perturbation,0.968,0.01,0.944,0.01,overlap,TxPert,0.932,0.012,overlap,***
+deg_r2 k=50,Tahoe-100M,Unseen pert.,chemical,other,0.894,0.016,0.875,0.014,overlap,MLP,0.894,0.011,overlap,ns
+deg_r2 k=50,Tahoe-100M,Unseen mechanism,chemical,other,0.75,0.048,0.685,0.063,overlap,MLP,0.737,0.054,overlap,ns
+deg_r2 k=50,Tahoe-100M,Unseen cell line,chemical,seen-perturbation,0.914,0.01,0.91,0.013,overlap,Rhaist,0.906,0.012,overlap,ns
+deg_r2 k=50,EmeraldBay,Unseen pert./cell,chemical,seen-perturbation,0.907,0.015,0.912,0.032,overlap,Rhaist,0.909,0.027,overlap,
+deg_r2 k=50,EmeraldBay,Unseen pert.,chemical,other,0.888,0.026,0.879,0.032,overlap,TxPert,0.843,0.039,overlap,
+deg_r2 k=50,EmeraldBay,Unseen mechanism,chemical,other,0.887,0.014,0.896,0.002,overlap,TxPert,0.864,0.031,overlap,
+deg_r2 k=50,EmeraldBay,Unseen cell line,chemical,seen-perturbation,0.872,0.028,0.885,0.026,overlap,Rhaist,0.895,0.011,overlap,ns
+deg_r2 k=50,SciPlex,Unseen pert./cell,chemical,seen-perturbation,0.893,0.015,0.866,0.014,overlap,Rhaist,0.855,0.017,overlap,***
+deg_r2 k=50,SciPlex,Unseen pert.,chemical,other,0.903,0.014,0.865,0.022,overlap,MLP,0.739,0.027,better,***
+deg_r2 k=50,SciPlex,Unseen mechanism,chemical,other,0.882,0.044,0.867,0.048,overlap,MLP,0.757,0.05,overlap,***
+deg_r2 k=50,L1000,Unseen pert./cell,chemical,seen-perturbation,0.609,0.009,0.471,0.011,better,Rhaist,0.585,0.011,overlap,***
+deg_r2 k=50,L1000,Unseen pert.,chemical,other,0.578,0.012,0.405,0.013,better,C2S,0.35,0.012,better,***
+deg_r2 k=50,L1000,Unseen cell line,chemical,seen-perturbation,0.362,0.02,0.351,0.02,overlap,Rhaist,0.362,0.02,overlap,***
+deg_r2 k=50,Nadig/Repl.,HepG2,genetic,other,0.927,0.007,0.877,0.01,better,TxPert,0.904,0.006,overlap,***
+deg_r2 k=50,Nadig/Repl.,Jurkat,genetic,other,0.96,0.004,0.943,0.004,better,GEARS,0.938,0.004,better,***
+deg_r2 k=50,Nadig/Repl.,K562,genetic,other,0.964,0.003,0.95,0.004,better,GEARS,0.949,0.004,better,***
+deg_r2 k=50,Nadig/Repl.,RPE1,genetic,other,0.939,0.005,0.916,0.006,better,TxPert,0.893,0.005,better,***
+deg_r2 k=50,VCC,Unseen gene KD,genetic,other,0.882,0.013,0.868,0.014,overlap,GEARS,0.866,0.014,overlap,***
+deg_r2 k=50,Norman,Both genes seen,genetic,other,0.951,0.009,0.937,0.01,overlap,GEARS,0.913,0.014,overlap,**
+deg_r2 k=50,Norman,One gene seen,genetic,other,0.943,0.004,0.937,0.005,overlap,GEARS,0.916,0.008,better,***
+deg_r2 k=50,Norman,Both genes unseen,genetic,other,0.943,0.01,0.919,0.011,overlap,GEARS,0.931,0.011,overlap,*
+deg_r2 k=50,Parse PBMC,Unseen pert./cell,cytokine,seen-perturbation,0.91,0.009,0.91,0.015,overlap,Rhaist,0.946,0.006,worse,ns
+deg_r2 k=50,Parse PBMC,Unseen pert.,cytokine,other,0.88,0.011,0.895,0.013,overlap,TxPert,0.751,0.02,better,***
+deg_r2 k=50,Parse PBMC,Unseen donor,cytokine,seen-perturbation,0.928,0.01,0.922,0.012,overlap,Rhaist,0.924,0.012,overlap,ns
+deg_r2 k=50,Parse PBMC,Unseen cell type,cytokine,seen-perturbation,0.959,0.004,0.932,0.011,overlap,Rhaist,0.936,0.01,overlap,ns
+deg_r2 k=50,Dong PBMC,Unseen pert./cell,cytokine,seen-perturbation,0.891,0.02,0.949,0.016,overlap,SE600M,0.953,0.012,overlap,ns
+deg_r2 k=50,Dong PBMC,Unseen pert.,cytokine,other,0.878,0.023,0.831,0.055,overlap,TxPert,0.759,0.063,overlap,ns
+deg_r2 k=50,Dong PBMC,Unseen donor,cytokine,seen-perturbation,0.926,0.02,0.95,0.019,overlap,Rhaist,0.956,0.014,overlap,ns
+deg_r2 k=50,Dong PBMC,Unseen cell type,cytokine,seen-perturbation,0.911,0.017,0.974,0.003,worse,Rhaist,0.972,0.003,worse,ns
+deg_r2 k=50,TISCH2,Within study,clinical,other,0.686,0.018,0.634,0.018,overlap,C2S,0.351,0.018,better,***
+deg_r2 k=50,TISCH2,Cross study,clinical,other,0.325,0.031,0.447,0.025,worse,C2S,0.247,0.028,overlap,ns
+deg_r2 k=100,Tahoe-100M,Unseen pert./cell,chemical,seen-perturbation,0.972,0.008,0.954,0.007,overlap,TxPert,0.948,0.01,overlap,***
+deg_r2 k=100,Tahoe-100M,Unseen pert.,chemical,other,0.92,0.012,0.904,0.01,overlap,MLP,0.916,0.008,overlap,ns
+deg_r2 k=100,Tahoe-100M,Unseen mechanism,chemical,other,0.815,0.035,0.765,0.047,overlap,MLP,0.802,0.042,overlap,ns
+deg_r2 k=100,Tahoe-100M,Unseen cell line,chemical,seen-perturbation,0.929,0.009,0.925,0.011,overlap,Rhaist,0.921,0.01,overlap,*
+deg_r2 k=100,EmeraldBay,Unseen pert./cell,chemical,seen-perturbation,0.926,0.012,0.922,0.025,overlap,Rhaist,0.924,0.022,overlap,
+deg_r2 k=100,EmeraldBay,Unseen pert.,chemical,other,0.905,0.016,0.898,0.023,overlap,TxPert,0.854,0.031,overlap,
+deg_r2 k=100,EmeraldBay,Unseen mechanism,chemical,other,0.901,0.007,0.906,0.015,overlap,TxPert,0.87,0.006,better,
+deg_r2 k=100,EmeraldBay,Unseen cell line,chemical,seen-perturbation,0.887,0.026,0.897,0.023,overlap,Rhaist,0.856,0.038,overlap,**
+deg_r2 k=100,SciPlex,Unseen pert./cell,chemical,seen-perturbation,0.918,0.008,0.886,0.013,overlap,Rhaist,0.874,0.019,overlap,***
+deg_r2 k=100,SciPlex,Unseen pert.,chemical,other,0.923,0.01,0.896,0.016,overlap,MLP,0.768,0.021,better,***
+deg_r2 k=100,SciPlex,Unseen mechanism,chemical,other,0.907,0.038,0.896,0.041,overlap,MLP,0.789,0.045,overlap,***
+deg_r2 k=100,L1000,Unseen pert./cell,chemical,seen-perturbation,0.618,0.009,0.49,0.01,better,Rhaist,0.603,0.01,overlap,***
+deg_r2 k=100,L1000,Unseen pert.,chemical,other,0.598,0.01,0.448,0.012,better,C2S,0.382,0.012,better,***
+deg_r2 k=100,L1000,Unseen cell line,chemical,seen-perturbation,0.379,0.019,0.393,0.018,overlap,Rhaist,0.382,0.02,overlap,ns
+deg_r2 k=100,Nadig/Repl.,HepG2,genetic,other,0.933,0.007,0.888,0.009,better,TxPert,0.896,0.006,better,***
+deg_r2 k=100,Nadig/Repl.,Jurkat,genetic,other,0.962,0.004,0.95,0.004,overlap,GEARS,0.943,0.004,better,***
+deg_r2 k=100,Nadig/Repl.,K562,genetic,other,0.969,0.003,0.959,0.003,overlap,GEARS,0.958,0.003,overlap,***
+deg_r2 k=100,Nadig/Repl.,RPE1,genetic,other,0.947,0.003,0.928,0.005,better,GEARS,0.9,0.006,better,***
+deg_r2 k=100,VCC,Unseen gene KD,genetic,other,0.921,0.009,0.913,0.01,overlap,GEARS,0.911,0.01,overlap,***
+deg_r2 k=100,Norman,Both genes seen,genetic,other,0.961,0.007,0.958,0.007,overlap,TxPert,0.942,0.01,overlap,ns
+deg_r2 k=100,Norman,One gene seen,genetic,other,0.956,0.003,0.952,0.004,overlap,TxPert,0.937,0.005,better,***
+deg_r2 k=100,Norman,Both genes unseen,genetic,other,0.954,0.007,0.936,0.009,overlap,GEARS,0.943,0.009,overlap,*
+deg_r2 k=100,Parse PBMC,Unseen pert./cell,cytokine,seen-perturbation,0.924,0.007,0.927,0.011,overlap,Rhaist,0.955,0.005,worse,ns
+deg_r2 k=100,Parse PBMC,Unseen pert.,cytokine,other,0.905,0.007,0.921,0.009,overlap,TxPert,0.775,0.016,better,***
+deg_r2 k=100,Parse PBMC,Unseen donor,cytokine,seen-perturbation,0.938,0.008,0.934,0.009,overlap,Rhaist,0.936,0.009,overlap,ns
+deg_r2 k=100,Parse PBMC,Unseen cell type,cytokine,seen-perturbation,0.964,0.003,0.946,0.007,overlap,Rhaist,0.949,0.007,overlap,ns
+deg_r2 k=100,Dong PBMC,Unseen pert./cell,cytokine,seen-perturbation,0.895,0.026,0.952,0.02,overlap,TxPert,0.95,0.011,overlap,ns
+deg_r2 k=100,Dong PBMC,Unseen pert.,cytokine,other,0.872,0.024,0.853,0.038,overlap,C2S,0.791,0.04,overlap,ns
+deg_r2 k=100,Dong PBMC,Unseen donor,cytokine,seen-perturbation,0.931,0.027,0.954,0.022,overlap,Rhaist,0.957,0.019,overlap,ns
+deg_r2 k=100,Dong PBMC,Unseen cell type,cytokine,seen-perturbation,0.933,0.011,0.981,0.002,worse,Rhaist,0.979,0.002,worse,ns
+deg_r2 k=100,TISCH2,Within study,clinical,other,0.721,0.017,0.666,0.018,overlap,C2S,0.408,0.017,better,***
+deg_r2 k=100,TISCH2,Cross study,clinical,other,0.405,0.028,0.526,0.022,worse,C2S,0.329,0.024,overlap,**
+deg_overlap n=50,Tahoe-100M,Unseen pert./cell,chemical,seen-perturbation,0.124,0.009,0.049,0.005,better,Rhaist,0.133,0.009,overlap,ns
+deg_overlap n=50,Tahoe-100M,Unseen pert.,chemical,other,0.149,0.008,0.034,0.003,better,TxPert,0.041,0.005,better,***
+deg_overlap n=50,Tahoe-100M,Unseen mechanism,chemical,other,0.148,0.007,0.033,0.003,better,TxPert,0.038,0.004,better,***
+deg_overlap n=50,Tahoe-100M,Unseen cell line,chemical,seen-perturbation,0.088,0.007,0.053,0.005,better,Rhaist,0.101,0.007,overlap,ns
+deg_overlap n=50,EmeraldBay,Unseen pert./cell,chemical,seen-perturbation,0.04,0.006,0.026,0.005,overlap,Rhaist,0.02,0.004,better,**
+deg_overlap n=50,EmeraldBay,Unseen pert.,chemical,other,0.057,0.005,0.018,0.003,better,TxPert,0.031,0.005,better,***
+deg_overlap n=50,EmeraldBay,Unseen mechanism,chemical,other,0.021,0.005,0.004,0.002,better,TxPert,0.009,0.004,overlap,ns
+deg_overlap n=50,EmeraldBay,Unseen cell line,chemical,seen-perturbation,0.047,0.005,0.038,0.005,overlap,TxPert,0.015,0.003,better,***
+deg_overlap n=50,SciPlex,Unseen pert./cell,chemical,seen-perturbation,0.043,0.008,0.023,0.004,overlap,TxPert,0.006,0.001,better,***
+deg_overlap n=50,SciPlex,Unseen pert.,chemical,other,0.027,0.005,0.01,0.002,better,MLP,0.005,0.004,better,***
+deg_overlap n=50,SciPlex,Unseen mechanism,chemical,other,0.032,0.012,0.003,0.002,better,C2S,0.003,0.002,better,*
+deg_overlap n=50,L1000,Unseen pert./cell,chemical,seen-perturbation,0.037,0.004,0.041,0.004,overlap,Rhaist,0.043,0.004,overlap,ns
+deg_overlap n=50,L1000,Unseen pert.,chemical,other,0.054,0.004,0.043,0.004,overlap,TxPert,0.036,0.003,better,***
+deg_overlap n=50,L1000,Unseen cell line,chemical,seen-perturbation,0.014,0.004,0.012,0.003,overlap,Rhaist,0.013,0.004,overlap,ns
+deg_overlap n=50,Nadig/Repl.,HepG2,genetic,other,0.057,0.005,0.095,0.007,worse,GEARS,0.021,0.002,better,***
+deg_overlap n=50,Nadig/Repl.,Jurkat,genetic,other,0.034,0.005,0.037,0.004,overlap,C2S,0.016,0.002,better,**
+deg_overlap n=50,Nadig/Repl.,K562,genetic,other,0.035,0.004,0.089,0.007,worse,GEARS,0.017,0.002,better,***
+deg_overlap n=50,Nadig/Repl.,RPE1,genetic,other,0.036,0.003,0.071,0.006,worse,GEARS,0.016,0.002,better,***
+deg_overlap n=50,VCC,Unseen gene KD,genetic,other,0.065,0.005,0.073,0.005,overlap,GEARS,0.047,0.004,better,**
+deg_overlap n=50,Norman,Both genes seen,genetic,other,0.041,0.006,0.07,0.015,overlap,TxPert,0.046,0.01,overlap,ns
+deg_overlap n=50,Norman,One gene seen,genetic,other,0.051,0.004,0.069,0.005,worse,GEARS,0.037,0.003,better,**
+deg_overlap n=50,Norman,Both genes unseen,genetic,other,0.022,0.005,0.053,0.012,overlap,GEARS,0.036,0.009,overlap,ns
+deg_overlap n=50,Parse PBMC,Unseen pert./cell,cytokine,seen-perturbation,0.023,0.004,0.018,0.003,overlap,Rhaist,0.051,0.006,worse,ns
+deg_overlap n=50,Parse PBMC,Unseen pert.,cytokine,other,0.015,0.003,0.006,0.001,better,TxPert,0.022,0.004,overlap,ns
+deg_overlap n=50,Parse PBMC,Unseen donor,cytokine,seen-perturbation,0.018,0.004,0.017,0.004,overlap,Rhaist,0.02,0.005,overlap,ns
+deg_overlap n=50,Parse PBMC,Unseen cell type,cytokine,seen-perturbation,0.017,0.003,0.011,0.002,overlap,TxPert,0.022,0.003,overlap,ns
+deg_overlap n=50,Dong PBMC,Unseen pert./cell,cytokine,seen-perturbation,0.007,0.005,0.003,0.003,overlap,C2S,0.285,0.084,worse,ns
+deg_overlap n=50,Dong PBMC,Unseen pert.,cytokine,other,0.016,0.006,0.007,0.003,overlap,C2S,0.03,0.008,overlap,ns
+deg_overlap n=50,Dong PBMC,Unseen donor,cytokine,seen-perturbation,0.003,0.002,0.006,0.002,overlap,C2S,0.189,0.042,worse,ns
+deg_overlap n=50,Dong PBMC,Unseen cell type,cytokine,seen-perturbation,0.004,0.001,0.009,0.003,overlap,C2S,0.077,0.02,worse,ns
+deg_overlap n=50,TISCH2,Within study,clinical,other,0.052,0.006,0.03,0.004,better,C2S,0.029,0.004,better,*
+deg_overlap n=50,TISCH2,Cross study,clinical,other,0.025,0.003,0.003,0.001,better,C2S,0.022,0.003,overlap,ns
+deg_overlap n=100,Tahoe-100M,Unseen pert./cell,chemical,seen-perturbation,0.129,0.01,0.07,0.005,better,Rhaist,0.129,0.009,overlap,ns
+deg_overlap n=100,Tahoe-100M,Unseen pert.,chemical,other,0.139,0.008,0.066,0.004,better,TxPert,0.051,0.005,better,***
+deg_overlap n=100,Tahoe-100M,Unseen mechanism,chemical,other,0.15,0.009,0.062,0.004,better,TxPert,0.046,0.004,better,***
+deg_overlap n=100,Tahoe-100M,Unseen cell line,chemical,seen-perturbation,0.092,0.007,0.079,0.005,overlap,Rhaist,0.094,0.007,overlap,ns
+deg_overlap n=100,EmeraldBay,Unseen pert./cell,chemical,seen-perturbation,0.039,0.006,0.026,0.004,overlap,Rhaist,0.021,0.005,overlap,**
+deg_overlap n=100,EmeraldBay,Unseen pert.,chemical,other,0.063,0.006,0.03,0.003,better,TxPert,0.03,0.005,better,***
+deg_overlap n=100,EmeraldBay,Unseen mechanism,chemical,other,0.02,0.006,0.007,0.003,overlap,TxPert,0.01,0.004,overlap,*
+deg_overlap n=100,EmeraldBay,Unseen cell line,chemical,seen-perturbation,0.05,0.006,0.041,0.005,overlap,TxPert,0.013,0.003,better,***
+deg_overlap n=100,SciPlex,Unseen pert./cell,chemical,seen-perturbation,0.04,0.008,0.023,0.004,overlap,Tx1-3B,0.009,0.002,better,***
+deg_overlap n=100,SciPlex,Unseen pert.,chemical,other,0.026,0.006,0.012,0.003,overlap,MLP,0.013,0.004,overlap,*
+deg_overlap n=100,SciPlex,Unseen mechanism,chemical,other,0.033,0.013,0.008,0.005,overlap,MLP,0.007,0.003,overlap,ns
+deg_overlap n=100,L1000,Unseen pert./cell,chemical,seen-perturbation,0.04,0.004,0.042,0.004,overlap,Rhaist,0.045,0.004,overlap,ns
+deg_overlap n=100,L1000,Unseen pert.,chemical,other,0.059,0.005,0.043,0.004,overlap,TxPert,0.035,0.003,better,***
+deg_overlap n=100,L1000,Unseen cell line,chemical,seen-perturbation,0.015,0.004,0.013,0.003,overlap,Rhaist,0.014,0.004,overlap,**
+deg_overlap n=100,Nadig/Repl.,HepG2,genetic,other,0.058,0.006,0.082,0.006,worse,GEARS,0.02,0.002,better,***
+deg_overlap n=100,Nadig/Repl.,Jurkat,genetic,other,0.028,0.003,0.036,0.004,overlap,C2S,0.021,0.002,overlap,ns
+deg_overlap n=100,Nadig/Repl.,K562,genetic,other,0.037,0.004,0.081,0.007,worse,C2S,0.026,0.002,overlap,*
+deg_overlap n=100,Nadig/Repl.,RPE1,genetic,other,0.037,0.004,0.057,0.006,worse,C2S,0.02,0.001,better,***
+deg_overlap n=100,VCC,Unseen gene KD,genetic,other,0.06,0.004,0.067,0.005,overlap,GEARS,0.047,0.003,overlap,***
+deg_overlap n=100,Norman,Both genes seen,genetic,other,0.031,0.006,0.072,0.013,worse,GEARS,0.037,0.007,overlap,ns
+deg_overlap n=100,Norman,One gene seen,genetic,other,0.047,0.004,0.078,0.006,worse,GEARS,0.047,0.004,overlap,ns
+deg_overlap n=100,Norman,Both genes unseen,genetic,other,0.016,0.005,0.066,0.018,worse,TxPert,0.044,0.018,overlap,ns
+deg_overlap n=100,Parse PBMC,Unseen pert./cell,cytokine,seen-perturbation,0.022,0.004,0.018,0.003,overlap,Rhaist,0.046,0.006,worse,ns
+deg_overlap n=100,Parse PBMC,Unseen pert.,cytokine,other,0.015,0.003,0.007,0.001,better,TxPert,0.022,0.004,overlap,ns
+deg_overlap n=100,Parse PBMC,Unseen donor,cytokine,seen-perturbation,0.018,0.004,0.016,0.004,overlap,TxPert,0.018,0.003,overlap,ns
+deg_overlap n=100,Parse PBMC,Unseen cell type,cytokine,seen-perturbation,0.016,0.003,0.011,0.002,overlap,TxPert,0.019,0.003,overlap,ns
+deg_overlap n=100,Dong PBMC,Unseen pert./cell,cytokine,seen-perturbation,0.004,0.003,0.001,0.001,overlap,C2S,0.24,0.073,worse,ns
+deg_overlap n=100,Dong PBMC,Unseen pert.,cytokine,other,0.011,0.004,0.006,0.002,overlap,scGPT,0.043,0.015,overlap,ns
+deg_overlap n=100,Dong PBMC,Unseen donor,cytokine,seen-perturbation,0.002,0.001,0.006,0.001,worse,C2S,0.164,0.032,worse,ns
+deg_overlap n=100,Dong PBMC,Unseen cell type,cytokine,seen-perturbation,0.004,0.001,0.006,0.002,overlap,C2S,0.099,0.022,worse,ns
+deg_overlap n=100,TISCH2,Within study,clinical,other,0.046,0.005,0.026,0.004,better,C2S,0.026,0.004,better,*
+deg_overlap n=100,TISCH2,Cross study,clinical,other,0.024,0.003,0.004,0.001,better,C2S,0.023,0.003,overlap,ns
+deg_overlap n=200,Tahoe-100M,Unseen pert./cell,chemical,seen-perturbation,0.109,0.01,0.072,0.006,better,Rhaist,0.105,0.009,overlap,ns
+deg_overlap n=200,Tahoe-100M,Unseen pert.,chemical,other,0.108,0.007,0.071,0.004,better,TxPert,0.048,0.004,better,***
+deg_overlap n=200,Tahoe-100M,Unseen mechanism,chemical,other,0.114,0.007,0.074,0.004,better,TxPert,0.046,0.003,better,***
+deg_overlap n=200,Tahoe-100M,Unseen cell line,chemical,seen-perturbation,0.078,0.007,0.077,0.005,overlap,Rhaist,0.076,0.007,overlap,ns
+deg_overlap n=200,EmeraldBay,Unseen pert./cell,chemical,seen-perturbation,0.036,0.005,0.024,0.005,overlap,Rhaist,0.019,0.005,overlap,***
+deg_overlap n=200,EmeraldBay,Unseen pert.,chemical,other,0.061,0.006,0.04,0.004,better,TxPert,0.028,0.004,better,***
+deg_overlap n=200,EmeraldBay,Unseen mechanism,chemical,other,0.024,0.007,0.01,0.003,overlap,MLP,0.01,0.003,overlap,ns
+deg_overlap n=200,EmeraldBay,Unseen cell line,chemical,seen-perturbation,0.044,0.005,0.038,0.005,overlap,Rhaist,0.01,0.002,better,***
+deg_overlap n=200,SciPlex,Unseen pert./cell,chemical,seen-perturbation,0.034,0.006,0.023,0.004,overlap,Tx1-3B,0.02,0.003,overlap,ns
+deg_overlap n=200,SciPlex,Unseen pert.,chemical,other,0.024,0.005,0.016,0.003,overlap,MLP,0.019,0.004,overlap,ns
+deg_overlap n=200,SciPlex,Unseen mechanism,chemical,other,0.032,0.012,0.008,0.004,overlap,MLP,0.015,0.006,overlap,ns
+deg_overlap n=200,L1000,Unseen pert./cell,chemical,seen-perturbation,0.041,0.004,0.044,0.004,overlap,Rhaist,0.047,0.004,overlap,ns
+deg_overlap n=200,L1000,Unseen pert.,chemical,other,0.06,0.005,0.044,0.004,overlap,TxPert,0.037,0.003,better,***
+deg_overlap n=200,L1000,Unseen cell line,chemical,seen-perturbation,0.015,0.004,0.013,0.004,overlap,Rhaist,0.015,0.004,overlap,ns
+deg_overlap n=200,Nadig/Repl.,HepG2,genetic,other,0.052,0.005,0.066,0.006,overlap,GEARS,0.019,0.002,better,***
+deg_overlap n=200,Nadig/Repl.,Jurkat,genetic,other,0.024,0.002,0.033,0.003,overlap,C2S,0.022,0.002,overlap,ns
+deg_overlap n=200,Nadig/Repl.,K562,genetic,other,0.036,0.003,0.063,0.005,worse,C2S,0.031,0.002,overlap,ns
+deg_overlap n=200,Nadig/Repl.,RPE1,genetic,other,0.037,0.004,0.046,0.005,overlap,C2S,0.021,0.001,better,***
+deg_overlap n=200,VCC,Unseen gene KD,genetic,other,0.053,0.004,0.055,0.004,overlap,GEARS,0.045,0.003,overlap,***
+deg_overlap n=200,Norman,Both genes seen,genetic,other,0.026,0.006,0.076,0.013,worse,GEARS,0.034,0.006,overlap,ns
+deg_overlap n=200,Norman,One gene seen,genetic,other,0.04,0.003,0.078,0.007,worse,GEARS,0.042,0.003,overlap,ns
+deg_overlap n=200,Norman,Both genes unseen,genetic,other,0.013,0.004,0.048,0.014,overlap,TxPert,0.034,0.014,overlap,ns
+deg_overlap n=200,Parse PBMC,Unseen pert./cell,cytokine,seen-perturbation,0.022,0.004,0.018,0.003,overlap,Rhaist,0.039,0.005,overlap,ns
+deg_overlap n=200,Parse PBMC,Unseen pert.,cytokine,other,0.019,0.003,0.01,0.002,overlap,TxPert,0.021,0.004,overlap,ns
+deg_overlap n=200,Parse PBMC,Unseen donor,cytokine,seen-perturbation,0.016,0.003,0.014,0.003,overlap,TxPert,0.018,0.003,overlap,ns
+deg_overlap n=200,Parse PBMC,Unseen cell type,cytokine,seen-perturbation,0.013,0.003,0.009,0.002,overlap,TxPert,0.018,0.003,overlap,ns
+deg_overlap n=200,Dong PBMC,Unseen pert./cell,cytokine,seen-perturbation,0.002,0.001,0.001,0.001,overlap,C2S,0.201,0.065,worse,ns
+deg_overlap n=200,Dong PBMC,Unseen pert.,cytokine,other,0.006,0.002,0.005,0.002,overlap,scGPT,0.119,0.03,worse,ns
+deg_overlap n=200,Dong PBMC,Unseen donor,cytokine,seen-perturbation,0.002,0.001,0.004,0.001,overlap,scGPT,0.241,0.037,worse,ns
+deg_overlap n=200,Dong PBMC,Unseen cell type,cytokine,seen-perturbation,0.002,0.001,0.004,0.001,overlap,C2S,0.1,0.019,worse,ns
+deg_overlap n=200,TISCH2,Within study,clinical,other,0.039,0.005,0.024,0.004,overlap,C2S,0.025,0.003,overlap,**
+deg_overlap n=200,TISCH2,Cross study,clinical,other,0.023,0.003,0.006,0.001,better,C2S,0.027,0.003,overlap,ns
+deg_overlap n=500,Tahoe-100M,Unseen pert./cell,chemical,seen-perturbation,0.076,0.009,0.058,0.007,overlap,Rhaist,0.07,0.008,overlap,***
+deg_overlap n=500,Tahoe-100M,Unseen pert.,chemical,other,0.063,0.004,0.054,0.004,overlap,C2S,0.062,0.006,overlap,ns
+deg_overlap n=500,Tahoe-100M,Unseen mechanism,chemical,other,0.066,0.005,0.057,0.004,overlap,MLP,0.065,0.003,overlap,ns
+deg_overlap n=500,Tahoe-100M,Unseen cell line,chemical,seen-perturbation,0.065,0.004,0.06,0.004,overlap,C2S,0.056,0.003,overlap,ns
+deg_overlap n=500,EmeraldBay,Unseen pert./cell,chemical,seen-perturbation,0.031,0.005,0.021,0.004,overlap,Rhaist,0.017,0.004,overlap,***
+deg_overlap n=500,EmeraldBay,Unseen pert.,chemical,other,0.054,0.006,0.036,0.004,overlap,TxPert,0.022,0.004,better,***
+deg_overlap n=500,EmeraldBay,Unseen mechanism,chemical,other,0.023,0.006,0.011,0.003,overlap,MLP,0.012,0.004,overlap,ns
+deg_overlap n=500,EmeraldBay,Unseen cell line,chemical,seen-perturbation,0.032,0.004,0.03,0.004,overlap,MLP,0.02,0.003,overlap,*
+deg_overlap n=500,SciPlex,Unseen pert./cell,chemical,seen-perturbation,0.026,0.004,0.021,0.004,overlap,Tx1-3B,0.029,0.004,overlap,ns
+deg_overlap n=500,SciPlex,Unseen pert.,chemical,other,0.022,0.004,0.016,0.004,overlap,MLP,0.029,0.005,overlap,ns
+deg_overlap n=500,SciPlex,Unseen mechanism,chemical,other,0.031,0.012,0.01,0.005,overlap,MLP,0.025,0.009,overlap,ns
+deg_overlap n=500,L1000,Unseen pert./cell,chemical,seen-perturbation,0.043,0.004,0.047,0.004,overlap,Rhaist,0.049,0.004,overlap,ns
+deg_overlap n=500,L1000,Unseen pert.,chemical,other,0.064,0.005,0.046,0.004,better,TxPert,0.042,0.003,better,***
+deg_overlap n=500,L1000,Unseen cell line,chemical,seen-perturbation,0.016,0.004,0.014,0.004,overlap,Rhaist,0.016,0.004,overlap,ns
+deg_overlap n=500,Nadig/Repl.,HepG2,genetic,other,0.04,0.004,0.043,0.004,overlap,MLP,0.03,0.002,overlap,ns
+deg_overlap n=500,Nadig/Repl.,Jurkat,genetic,other,0.02,0.002,0.025,0.002,overlap,scGPT,0.061,0.008,worse,ns
+deg_overlap n=500,Nadig/Repl.,K562,genetic,other,0.033,0.002,0.044,0.003,worse,C2S,0.026,0.001,better,ns
+deg_overlap n=500,Nadig/Repl.,RPE1,genetic,other,0.028,0.003,0.03,0.003,overlap,MLP,0.045,0.002,worse,ns
+deg_overlap n=500,VCC,Unseen gene KD,genetic,other,0.047,0.003,0.043,0.002,overlap,GEARS,0.038,0.002,overlap,***
+deg_overlap n=500,Norman,Both genes seen,genetic,other,0.028,0.006,0.085,0.016,worse,GEARS,0.026,0.005,overlap,ns
+deg_overlap n=500,Norman,One gene seen,genetic,other,0.031,0.002,0.07,0.007,worse,GEARS,0.032,0.002,overlap,ns
+deg_overlap n=500,Norman,Both genes unseen,genetic,other,0.013,0.004,0.03,0.01,overlap,MLP,0.068,0.014,worse,ns
+deg_overlap n=500,Parse PBMC,Unseen pert./cell,cytokine,seen-perturbation,0.019,0.004,0.018,0.003,overlap,Rhaist,0.029,0.004,overlap,ns
+deg_overlap n=500,Parse PBMC,Unseen pert.,cytokine,other,0.017,0.003,0.011,0.002,overlap,TxPert,0.017,0.003,overlap,ns
+deg_overlap n=500,Parse PBMC,Unseen donor,cytokine,seen-perturbation,0.012,0.002,0.012,0.002,overlap,TxPert,0.015,0.003,overlap,ns
+deg_overlap n=500,Parse PBMC,Unseen cell type,cytokine,seen-perturbation,0.012,0.002,0.008,0.002,overlap,TxPert,0.014,0.002,overlap,ns
+deg_overlap n=500,Dong PBMC,Unseen pert./cell,cytokine,seen-perturbation,0.002,0.001,0.002,0.001,overlap,scGPT,0.206,0.079,worse,ns
+deg_overlap n=500,Dong PBMC,Unseen pert.,cytokine,other,0.004,0.001,0.004,0.001,overlap,scGPT,0.14,0.032,worse,ns
+deg_overlap n=500,Dong PBMC,Unseen donor,cytokine,seen-perturbation,0.002,0.001,0.004,0.001,overlap,scGPT,0.274,0.037,worse,ns
+deg_overlap n=500,Dong PBMC,Unseen cell type,cytokine,seen-perturbation,0.002,0.001,0.003,0.001,overlap,scGPT,0.243,0.036,worse,ns
+deg_overlap n=500,TISCH2,Within study,clinical,other,0.028,0.004,0.019,0.003,overlap,C2S,0.026,0.003,overlap,ns
+deg_overlap n=500,TISCH2,Cross study,clinical,other,0.02,0.003,0.008,0.001,better,C2S,0.031,0.003,overlap,ns
+deg_overlap n=N,Tahoe-100M,Unseen pert./cell,chemical,seen-perturbation,0.097,0.011,0.145,0.014,overlap,C2S,0.228,0.011,worse,ns
+deg_overlap n=N,Tahoe-100M,Unseen pert.,chemical,other,0.142,0.012,0.101,0.01,overlap,C2S,0.269,0.009,worse,ns
+deg_overlap n=N,Tahoe-100M,Unseen mechanism,chemical,other,0.154,0.011,0.105,0.009,better,C2S,0.255,0.009,worse,ns
+deg_overlap n=N,Tahoe-100M,Unseen cell line,chemical,seen-perturbation,0.245,0.014,0.227,0.014,overlap,C2S,0.308,0.009,worse,ns
+deg_overlap n=N,EmeraldBay,Unseen pert./cell,chemical,seen-perturbation,0.028,0.004,0.019,0.003,overlap,MLP,0.018,0.004,overlap,ns
+deg_overlap n=N,EmeraldBay,Unseen pert.,chemical,other,0.043,0.004,0.031,0.004,overlap,MLP,0.064,0.011,overlap,ns
+deg_overlap n=N,EmeraldBay,Unseen mechanism,chemical,other,0.02,0.006,0.01,0.003,overlap,MLP,0.023,0.011,overlap,ns
+deg_overlap n=N,EmeraldBay,Unseen cell line,chemical,seen-perturbation,0.026,0.003,0.025,0.003,overlap,MLP,0.026,0.004,overlap,ns
+deg_overlap n=N,SciPlex,Unseen pert./cell,chemical,seen-perturbation,0.023,0.004,0.024,0.006,overlap,Tx1-3B,0.055,0.007,worse,ns
+deg_overlap n=N,SciPlex,Unseen pert.,chemical,other,0.02,0.004,0.014,0.003,overlap,MLP,0.04,0.007,overlap,ns
+deg_overlap n=N,SciPlex,Unseen mechanism,chemical,other,0.029,0.012,0.008,0.003,overlap,MLP,0.033,0.013,overlap,ns
+deg_overlap n=N,L1000,Unseen pert./cell,chemical,seen-perturbation,0.049,0.005,0.069,0.006,overlap,TxPert,0.081,0.006,worse,ns
+deg_overlap n=N,L1000,Unseen pert.,chemical,other,0.106,0.007,0.085,0.006,overlap,TxPert,0.152,0.008,worse,ns
+deg_overlap n=N,L1000,Unseen cell line,chemical,seen-perturbation,0.025,0.005,0.024,0.005,overlap,Rhaist,0.025,0.005,overlap,ns
+deg_overlap n=N,Nadig/Repl.,HepG2,genetic,other,0.027,0.003,0.027,0.003,overlap,scGPT,0.318,0.008,worse,ns
+deg_overlap n=N,Nadig/Repl.,Jurkat,genetic,other,0.016,0.001,0.019,0.002,overlap,scGPT,0.292,0.009,worse,ns
+deg_overlap n=N,Nadig/Repl.,K562,genetic,other,0.025,0.002,0.025,0.002,overlap,scGPT,0.317,0.01,worse,ns
+deg_overlap n=N,Nadig/Repl.,RPE1,genetic,other,0.02,0.003,0.02,0.003,overlap,scGPT,0.336,0.008,worse,ns
+deg_overlap n=N,VCC,Unseen gene KD,genetic,other,0.104,0.011,0.093,0.01,overlap,scGPT,0.283,0.022,worse,ns
+deg_overlap n=N,Norman,Both genes seen,genetic,other,0.065,0.018,0.121,0.02,overlap,scGPT,0.411,0.018,worse,
+deg_overlap n=N,Norman,One gene seen,genetic,other,0.028,0.003,0.073,0.007,worse,scGPT,0.35,0.014,worse,
+deg_overlap n=N,Norman,Both genes unseen,genetic,other,0.013,0.005,0.022,0.011,overlap,scGPT,0.364,0.035,worse,
+deg_overlap n=N,Parse PBMC,Unseen pert./cell,cytokine,seen-perturbation,0.017,0.003,0.02,0.005,overlap,C2S,0.036,0.007,overlap,ns
+deg_overlap n=N,Parse PBMC,Unseen pert.,cytokine,other,0.016,0.003,0.01,0.002,overlap,MLP,0.024,0.006,overlap,ns
+deg_overlap n=N,Parse PBMC,Unseen donor,cytokine,seen-perturbation,0.009,0.002,0.012,0.002,overlap,C2S,0.031,0.007,worse,ns
+deg_overlap n=N,Parse PBMC,Unseen cell type,cytokine,seen-perturbation,0.011,0.002,0.007,0.001,overlap,C2S,0.017,0.004,overlap,ns
+deg_overlap n=N,Dong PBMC,Unseen pert./cell,cytokine,seen-perturbation,0.002,0.001,0.002,0.001,overlap,scGPT,0.206,0.079,worse,ns
+deg_overlap n=N,Dong PBMC,Unseen pert.,cytokine,other,0.012,0.007,0.008,0.003,overlap,scGPT,0.185,0.036,worse,ns
+deg_overlap n=N,Dong PBMC,Unseen donor,cytokine,seen-perturbation,0.002,0.001,0.004,0.001,overlap,scGPT,0.274,0.037,worse,ns
+deg_overlap n=N,Dong PBMC,Unseen cell type,cytokine,seen-perturbation,0.002,0.001,0.003,0.001,overlap,scGPT,0.272,0.034,worse,ns
+deg_overlap n=N,TISCH2,Within study,clinical,other,0.036,0.004,0.027,0.004,overlap,C2S,0.048,0.005,overlap,ns
+deg_overlap n=N,TISCH2,Cross study,clinical,other,0.024,0.004,0.015,0.003,overlap,C2S,0.05,0.005,worse,ns
+pr_auc,Tahoe-100M,Unseen pert./cell,chemical,seen-perturbation,0.17,0.011,0.196,0.013,overlap,C2S,0.288,0.015,worse,ns
+pr_auc,Tahoe-100M,Unseen pert.,chemical,other,0.219,0.01,0.189,0.009,overlap,C2S,0.347,0.011,worse,ns
+pr_auc,Tahoe-100M,Unseen mechanism,chemical,other,0.232,0.009,0.201,0.008,overlap,C2S,0.373,0.013,worse,ns
+pr_auc,Tahoe-100M,Unseen cell line,chemical,seen-perturbation,0.302,0.013,0.273,0.013,overlap,C2S,0.357,0.012,worse,ns
+pr_auc,EmeraldBay,Unseen pert./cell,chemical,seen-perturbation,0.014,0.003,0.015,0.003,overlap,Tx1-3B,0.016,0.004,overlap,ns
+pr_auc,EmeraldBay,Unseen pert.,chemical,other,0.058,0.008,0.057,0.009,overlap,MLP,0.068,0.013,overlap,ns
+pr_auc,EmeraldBay,Unseen mechanism,chemical,other,0.015,0.008,0.018,0.01,overlap,MLP,0.02,0.012,overlap,ns
+pr_auc,EmeraldBay,Unseen cell line,chemical,seen-perturbation,0.023,0.003,0.024,0.003,overlap,Tx1-3B,0.035,0.005,overlap,ns
+pr_auc,SciPlex,Unseen pert./cell,chemical,seen-perturbation,0.025,0.005,0.029,0.007,overlap,Tx1-3B,0.037,0.008,overlap,ns
+pr_auc,SciPlex,Unseen pert.,chemical,other,0.017,0.004,0.014,0.004,overlap,C2S,0.03,0.006,overlap,ns
+pr_auc,SciPlex,Unseen mechanism,chemical,other,0.009,0.004,0.008,0.004,overlap,C2S,0.021,0.009,overlap,ns
+pr_auc,L1000,Unseen pert./cell,chemical,seen-perturbation,0.527,0.017,0.51,0.018,overlap,Rhaist,0.541,0.018,overlap,ns
+pr_auc,L1000,Unseen pert.,chemical,other,0.55,0.014,0.547,0.014,overlap,TxPert,0.506,0.013,overlap,***
+pr_auc,L1000,Unseen cell line,chemical,seen-perturbation,0.501,0.044,0.483,0.04,overlap,Rhaist,0.5,0.044,overlap,ns
+pr_auc,Nadig/Repl.,HepG2,genetic,other,0.09,0.005,0.086,0.004,overlap,scGPT,0.227,0.01,worse,ns
+pr_auc,Nadig/Repl.,Jurkat,genetic,other,0.05,0.003,0.045,0.003,overlap,scGPT,0.192,0.01,worse,ns
+pr_auc,Nadig/Repl.,K562,genetic,other,0.089,0.004,0.078,0.004,overlap,scGPT,0.189,0.009,worse,ns
+pr_auc,Nadig/Repl.,RPE1,genetic,other,0.085,0.004,0.081,0.004,overlap,scGPT,0.226,0.01,worse,ns
+pr_auc,VCC,Unseen gene KD,genetic,other,0.145,0.013,0.129,0.012,overlap,scGPT,0.201,0.019,overlap,ns
+pr_auc,Norman,Both genes seen,genetic,other,0.17,0.013,0.14,0.016,overlap,C2S,0.221,0.015,overlap,ns
+pr_auc,Norman,One gene seen,genetic,other,0.083,0.004,0.094,0.006,overlap,scGPT,0.185,0.011,worse,
+pr_auc,Norman,Both genes unseen,genetic,other,0.063,0.008,0.059,0.008,overlap,scGPT,0.212,0.033,worse,
+pr_auc,Parse PBMC,Unseen pert./cell,cytokine,seen-perturbation,0.033,0.006,0.034,0.006,overlap,C2S,0.059,0.009,overlap,ns
+pr_auc,Parse PBMC,Unseen pert.,cytokine,other,0.025,0.005,0.022,0.005,overlap,C2S,0.037,0.007,overlap,ns
+pr_auc,Parse PBMC,Unseen donor,cytokine,seen-perturbation,0.024,0.005,0.027,0.006,overlap,SE600M,0.051,0.008,worse,ns
+pr_auc,Parse PBMC,Unseen cell type,cytokine,seen-perturbation,0.02,0.004,0.018,0.003,overlap,Tx1-3B,0.033,0.004,overlap,ns
+pr_auc,Dong PBMC,Unseen pert./cell,cytokine,seen-perturbation,0.01,0.003,0.011,0.003,overlap,C2S,0.376,0.077,worse,
+pr_auc,Dong PBMC,Unseen pert.,cytokine,other,0.033,0.013,0.027,0.01,overlap,C2S,0.16,0.027,worse,ns
+pr_auc,Dong PBMC,Unseen donor,cytokine,seen-perturbation,0.009,0.001,0.011,0.001,overlap,Tx1-3B,0.222,0.035,worse,ns
+pr_auc,Dong PBMC,Unseen cell type,cytokine,seen-perturbation,0.029,0.005,0.025,0.004,overlap,C2S,0.203,0.028,worse,ns
+pr_auc,TISCH2,Within study,clinical,other,0.046,0.004,0.052,0.004,overlap,C2S,0.134,0.008,worse,ns
+pr_auc,TISCH2,Cross study,clinical,other,0.047,0.005,0.053,0.005,overlap,C2S,0.099,0.008,worse,ns
+roc_auc,Tahoe-100M,Unseen pert./cell,chemical,seen-perturbation,0.493,0.006,0.573,0.005,worse,C2S,0.659,0.005,worse,ns
+roc_auc,Tahoe-100M,Unseen pert.,chemical,other,0.51,0.006,0.457,0.004,better,C2S,0.668,0.004,worse,ns
+roc_auc,Tahoe-100M,Unseen mechanism,chemical,other,0.52,0.005,0.461,0.003,better,C2S,0.674,0.005,worse,ns
+roc_auc,Tahoe-100M,Unseen cell line,chemical,seen-perturbation,0.64,0.004,0.597,0.005,better,SE600M,0.676,0.002,worse,ns
+roc_auc,EmeraldBay,Unseen pert./cell,chemical,seen-perturbation,0.548,0.013,0.57,0.012,overlap,Tx1-3B,0.657,0.014,worse,ns
+roc_auc,EmeraldBay,Unseen pert.,chemical,other,0.588,0.008,0.526,0.007,better,MLP,0.649,0.011,worse,ns
+roc_auc,EmeraldBay,Unseen mechanism,chemical,other,0.475,0.011,0.427,0.014,overlap,MLP,0.684,0.022,worse,ns
+roc_auc,EmeraldBay,Unseen cell line,chemical,seen-perturbation,0.59,0.009,0.566,0.007,overlap,Tx1-3B,0.685,0.018,worse,ns
+roc_auc,SciPlex,Unseen pert./cell,chemical,seen-perturbation,0.554,0.012,0.533,0.016,overlap,C2S,0.573,0.012,overlap,ns
+roc_auc,SciPlex,Unseen pert.,chemical,other,0.58,0.015,0.492,0.013,better,C2S,0.598,0.013,overlap,ns
+roc_auc,SciPlex,Unseen mechanism,chemical,other,0.582,0.03,0.513,0.033,overlap,C2S,0.576,0.029,overlap,ns
+roc_auc,L1000,Unseen pert./cell,chemical,seen-perturbation,0.599,0.01,0.595,0.01,overlap,Rhaist,0.621,0.01,overlap,ns
+roc_auc,L1000,Unseen pert.,chemical,other,0.592,0.009,0.579,0.008,overlap,TxPert,0.538,0.008,better,***
+roc_auc,L1000,Unseen cell line,chemical,seen-perturbation,0.595,0.034,0.621,0.029,overlap,Rhaist,0.593,0.034,overlap,ns
+roc_auc,Nadig/Repl.,HepG2,genetic,other,0.541,0.004,0.528,0.004,overlap,scGPT,0.738,0.006,worse,ns
+roc_auc,Nadig/Repl.,Jurkat,genetic,other,0.488,0.006,0.45,0.006,better,scGPT,0.747,0.01,worse,ns
+roc_auc,Nadig/Repl.,K562,genetic,other,0.507,0.006,0.467,0.006,better,scGPT,0.693,0.007,worse,ns
+roc_auc,Nadig/Repl.,RPE1,genetic,other,0.554,0.004,0.54,0.004,overlap,scGPT,0.745,0.005,worse,ns
+roc_auc,VCC,Unseen gene KD,genetic,other,0.49,0.006,0.456,0.006,better,scGPT,0.57,0.01,worse,ns
+roc_auc,Norman,Both genes seen,genetic,other,0.695,0.008,0.66,0.011,overlap,scGPT,0.729,0.011,overlap,
+roc_auc,Norman,One gene seen,genetic,other,0.546,0.005,0.585,0.007,worse,scGPT,0.7,0.009,worse,
+roc_auc,Norman,Both genes unseen,genetic,other,0.544,0.014,0.517,0.01,overlap,scGPT,0.786,0.027,worse,
+roc_auc,Parse PBMC,Unseen pert./cell,cytokine,seen-perturbation,0.546,0.009,0.542,0.007,overlap,C2S,0.656,0.009,worse,ns
+roc_auc,Parse PBMC,Unseen pert.,cytokine,other,0.534,0.008,0.439,0.007,better,C2S,0.65,0.007,worse,ns
+roc_auc,Parse PBMC,Unseen donor,cytokine,seen-perturbation,0.442,0.011,0.523,0.008,worse,C2S,0.669,0.008,worse,ns
+roc_auc,Parse PBMC,Unseen cell type,cytokine,seen-perturbation,0.592,0.008,0.545,0.008,better,Tx1-3B,0.663,0.009,worse,ns
+roc_auc,Dong PBMC,Unseen pert./cell,cytokine,seen-perturbation,0.491,0.041,0.525,0.004,overlap,MLP,0.913,0.02,worse,
+roc_auc,Dong PBMC,Unseen pert.,cytokine,other,0.603,0.017,0.53,0.029,overlap,scGPT,0.854,0.01,worse,ns
+roc_auc,Dong PBMC,Unseen donor,cytokine,seen-perturbation,0.519,0.018,0.571,0.024,overlap,MLP,0.858,0.022,worse,ns
+roc_auc,Dong PBMC,Unseen cell type,cytokine,seen-perturbation,0.641,0.017,0.592,0.02,overlap,scGPT,0.819,0.017,worse,ns
+roc_auc,TISCH2,Within study,clinical,other,0.391,0.006,0.489,0.006,worse,C2S,0.682,0.007,worse,ns
+roc_auc,TISCH2,Cross study,clinical,other,0.402,0.006,0.492,0.004,worse,C2S,0.604,0.007,worse,ns
+de_direction_match,Tahoe-100M,Unseen pert./cell,chemical,seen-perturbation,0.884,0.005,0.783,0.008,better,Rhaist,0.84,0.01,better,***
+de_direction_match,Tahoe-100M,Unseen pert.,chemical,other,0.806,0.01,0.619,0.008,better,TxPert,0.698,0.01,better,***
+de_direction_match,Tahoe-100M,Unseen mechanism,chemical,other,0.822,0.006,0.658,0.007,better,TxPert,0.736,0.009,better,***
+de_direction_match,Tahoe-100M,Unseen cell line,chemical,seen-perturbation,0.873,0.005,0.777,0.009,better,Rhaist,0.858,0.006,overlap,***
+de_direction_match,EmeraldBay,Unseen pert./cell,chemical,seen-perturbation,0.905,0.011,0.751,0.018,better,Rhaist,0.819,0.018,better,***
+de_direction_match,EmeraldBay,Unseen pert.,chemical,other,0.766,0.012,0.569,0.011,better,TxPert,0.696,0.018,better,***
+de_direction_match,EmeraldBay,Unseen mechanism,chemical,other,0.818,0.021,0.621,0.036,better,TxPert,0.711,0.034,overlap,***
+de_direction_match,EmeraldBay,Unseen cell line,chemical,seen-perturbation,0.855,0.012,0.701,0.01,better,TxPert,0.702,0.027,better,***
+de_direction_match,SciPlex,Unseen pert./cell,chemical,seen-perturbation,0.822,0.018,0.577,0.025,better,TxPert,0.663,0.021,better,***
+de_direction_match,SciPlex,Unseen pert.,chemical,other,0.79,0.022,0.624,0.02,better,TxPert,0.663,0.021,better,***
+de_direction_match,SciPlex,Unseen mechanism,chemical,other,0.817,0.042,0.605,0.061,better,TxPert,0.677,0.039,overlap,*
+de_direction_match,L1000,Unseen pert./cell,chemical,seen-perturbation,0.763,0.015,0.718,0.017,overlap,Rhaist,0.774,0.016,overlap,ns
+de_direction_match,L1000,Unseen pert.,chemical,other,0.63,0.017,0.581,0.017,overlap,MLP,0.593,0.012,overlap,*
+de_direction_match,L1000,Unseen cell line,chemical,seen-perturbation,0.612,0.056,0.619,0.053,overlap,Rhaist,0.617,0.055,overlap,ns
+de_direction_match,Nadig/Repl.,HepG2,genetic,other,0.816,0.006,0.804,0.007,overlap,GEARS,0.711,0.005,better,***
+de_direction_match,Nadig/Repl.,Jurkat,genetic,other,0.773,0.008,0.717,0.009,better,GEARS,0.644,0.006,better,***
+de_direction_match,Nadig/Repl.,K562,genetic,other,0.758,0.007,0.721,0.008,better,GEARS,0.662,0.007,better,***
+de_direction_match,Nadig/Repl.,RPE1,genetic,other,0.818,0.007,0.805,0.008,overlap,TxPert,0.728,0.006,better,***
+de_direction_match,VCC,Unseen gene KD,genetic,other,0.624,0.007,0.586,0.007,better,GEARS,0.541,0.005,better,***
+de_direction_match,Norman,Both genes seen,genetic,other,0.868,0.013,0.747,0.023,better,TxPert,0.768,0.027,better,***
+de_direction_match,Norman,One gene seen,genetic,other,0.764,0.007,0.727,0.011,better,TxPert,0.739,0.011,overlap,*
+de_direction_match,Norman,Both genes unseen,genetic,other,0.854,0.012,0.807,0.012,overlap,TxPert,0.826,0.024,overlap,ns
+de_direction_match,Parse PBMC,Unseen pert./cell,cytokine,seen-perturbation,0.846,0.011,0.777,0.012,better,Rhaist,0.836,0.01,overlap,ns
+de_direction_match,Parse PBMC,Unseen pert.,cytokine,other,0.714,0.013,0.594,0.013,better,TxPert,0.706,0.013,overlap,ns
+de_direction_match,Parse PBMC,Unseen donor,cytokine,seen-perturbation,0.791,0.016,0.753,0.016,overlap,Rhaist,0.783,0.017,overlap,ns
+de_direction_match,Parse PBMC,Unseen cell type,cytokine,seen-perturbation,0.833,0.01,0.782,0.013,better,Rhaist,0.797,0.011,overlap,***
+de_direction_match,Dong PBMC,Unseen pert./cell,cytokine,seen-perturbation,0.973,0.012,0.864,0.092,overlap,Rhaist,0.991,0.004,overlap,
+de_direction_match,Dong PBMC,Unseen pert.,cytokine,other,0.946,0.018,0.831,0.045,overlap,TxPert,0.865,0.037,overlap,ns
+de_direction_match,Dong PBMC,Unseen donor,cytokine,seen-perturbation,0.939,0.03,0.862,0.042,overlap,Rhaist,0.914,0.035,overlap,*
+de_direction_match,Dong PBMC,Unseen cell type,cytokine,seen-perturbation,0.904,0.019,0.885,0.018,overlap,TxPert,0.847,0.036,overlap,*
+de_direction_match,TISCH2,Within study,clinical,other,0.908,0.007,0.698,0.011,better,C2S,0.605,0.014,better,***
+de_direction_match,TISCH2,Cross study,clinical,other,0.694,0.018,0.526,0.01,better,C2S,0.543,0.014,better,ns
+de_sig_recall,Tahoe-100M,Unseen pert./cell,chemical,seen-perturbation,0.699,0.01,0.53,0.012,better,TxPert,0.733,0.01,overlap,ns
+de_sig_recall,Tahoe-100M,Unseen pert.,chemical,other,0.636,0.011,0.396,0.008,better,TxPert,0.751,0.009,worse,ns
+de_sig_recall,Tahoe-100M,Unseen mechanism,chemical,other,0.66,0.01,0.405,0.007,better,TxPert,0.748,0.007,worse,ns
+de_sig_recall,Tahoe-100M,Unseen cell line,chemical,seen-perturbation,0.71,0.007,0.594,0.009,better,TxPert,0.893,0.002,worse,ns
+de_sig_recall,EmeraldBay,Unseen pert./cell,chemical,seen-perturbation,0.764,0.023,0.543,0.027,better,TxPert,0.764,0.023,overlap,ns
+de_sig_recall,EmeraldBay,Unseen pert.,chemical,other,0.624,0.016,0.517,0.013,better,TxPert,0.836,0.016,worse,ns
+de_sig_recall,EmeraldBay,Unseen mechanism,chemical,other,0.403,0.037,0.332,0.035,overlap,MLP,0.774,0.032,worse,ns
+de_sig_recall,EmeraldBay,Unseen cell line,chemical,seen-perturbation,0.577,0.017,0.512,0.017,overlap,TxPert,0.818,0.02,worse,ns
+de_sig_recall,SciPlex,Unseen pert./cell,chemical,seen-perturbation,0.776,0.019,0.382,0.026,better,TxPert,0.892,0.016,worse,ns
+de_sig_recall,SciPlex,Unseen pert.,chemical,other,0.672,0.025,0.449,0.026,better,TxPert,0.916,0.014,worse,ns
+de_sig_recall,SciPlex,Unseen mechanism,chemical,other,0.66,0.064,0.497,0.076,overlap,TxPert,0.891,0.033,worse,ns
+de_sig_recall,L1000,Unseen pert./cell,chemical,seen-perturbation,0.271,0.02,0.393,0.023,worse,TxPert,0.838,0.018,worse,ns
+de_sig_recall,L1000,Unseen pert.,chemical,other,0.373,0.018,0.279,0.016,better,TxPert,0.96,0.004,worse,ns
+de_sig_recall,L1000,Unseen cell line,chemical,seen-perturbation,0.492,0.05,0.52,0.048,overlap,TxPert,0.928,0.011,worse,ns
+de_sig_recall,Nadig/Repl.,HepG2,genetic,other,0.547,0.008,0.512,0.01,overlap,scGPT,0.81,0.009,worse,ns
+de_sig_recall,Nadig/Repl.,Jurkat,genetic,other,0.565,0.011,0.466,0.013,better,scGPT,0.835,0.011,worse,ns
+de_sig_recall,Nadig/Repl.,K562,genetic,other,0.636,0.009,0.555,0.01,better,scGPT,0.803,0.012,worse,ns
+de_sig_recall,Nadig/Repl.,RPE1,genetic,other,0.594,0.009,0.562,0.01,overlap,scGPT,0.805,0.008,worse,ns
+de_sig_recall,VCC,Unseen gene KD,genetic,other,0.516,0.013,0.357,0.013,better,scGPT,0.895,0.011,worse,ns
+de_sig_recall,Norman,Both genes seen,genetic,other,0.72,0.026,0.523,0.03,better,scGPT,0.951,0.006,worse,
+de_sig_recall,Norman,One gene seen,genetic,other,0.56,0.009,0.492,0.012,better,scGPT,0.843,0.013,worse,
+de_sig_recall,Norman,Both genes unseen,genetic,other,0.511,0.022,0.392,0.021,better,scGPT,0.903,0.041,worse,
+de_sig_recall,Parse PBMC,Unseen pert./cell,cytokine,seen-perturbation,0.836,0.011,0.642,0.015,better,GEARS,0.878,0.008,worse,ns
+de_sig_recall,Parse PBMC,Unseen pert.,cytokine,other,0.635,0.017,0.486,0.014,better,GEARS,0.883,0.007,worse,ns
+de_sig_recall,Parse PBMC,Unseen donor,cytokine,seen-perturbation,0.684,0.017,0.597,0.019,better,TxPert,0.878,0.009,worse,ns
+de_sig_recall,Parse PBMC,Unseen cell type,cytokine,seen-perturbation,0.698,0.017,0.624,0.018,better,GEARS,0.895,0.006,worse,ns
+de_sig_recall,Dong PBMC,Unseen pert./cell,cytokine,seen-perturbation,0.946,0.016,0.774,0.071,better,scGPT,0.967,0.013,overlap,
+de_sig_recall,Dong PBMC,Unseen pert.,cytokine,other,0.874,0.028,0.695,0.071,overlap,scGPT,0.957,0.01,worse,ns
+de_sig_recall,Dong PBMC,Unseen donor,cytokine,seen-perturbation,0.838,0.028,0.698,0.064,overlap,scGPT,0.879,0.044,overlap,ns
+de_sig_recall,Dong PBMC,Unseen cell type,cytokine,seen-perturbation,0.8,0.03,0.697,0.045,overlap,scGPT,0.963,0.006,worse,ns
+de_sig_recall,TISCH2,Within study,clinical,other,0.662,0.014,0.457,0.014,better,C2S,0.356,0.014,better,***
+de_sig_recall,TISCH2,Cross study,clinical,other,0.587,0.015,0.287,0.009,better,C2S,0.283,0.013,better,**
+de_spearman_lfc,Tahoe-100M,Unseen pert./cell,chemical,seen-perturbation,0.708,0.012,0.544,0.016,better,Rhaist,0.655,0.015,better,***
+de_spearman_lfc,Tahoe-100M,Unseen pert.,chemical,other,0.612,0.017,0.262,0.015,better,TxPert,0.425,0.018,better,***
+de_spearman_lfc,Tahoe-100M,Unseen mechanism,chemical,other,0.626,0.012,0.331,0.014,better,TxPert,0.491,0.017,better,***
+de_spearman_lfc,Tahoe-100M,Unseen cell line,chemical,seen-perturbation,0.686,0.009,0.527,0.016,better,Rhaist,0.666,0.013,overlap,ns
+de_spearman_lfc,EmeraldBay,Unseen pert./cell,chemical,seen-perturbation,0.72,0.02,0.417,0.031,better,Rhaist,0.51,0.043,better,***
+de_spearman_lfc,EmeraldBay,Unseen pert.,chemical,other,0.573,0.021,0.177,0.018,better,TxPert,0.369,0.032,better,***
+de_spearman_lfc,EmeraldBay,Unseen mechanism,chemical,other,0.455,0.066,0.218,0.047,better,TxPert,0.416,0.051,overlap,*
+de_spearman_lfc,EmeraldBay,Unseen cell line,chemical,seen-perturbation,0.671,0.018,0.35,0.024,better,TxPert,0.565,0.033,better,ns
+de_spearman_lfc,SciPlex,Unseen pert./cell,chemical,seen-perturbation,0.684,0.025,0.198,0.043,better,Tx1-3B,0.275,0.037,better,***
+de_spearman_lfc,SciPlex,Unseen pert.,chemical,other,0.647,0.037,0.318,0.039,better,TxPert,0.297,0.038,better,***
+de_spearman_lfc,SciPlex,Unseen mechanism,chemical,other,0.605,0.075,0.335,0.064,overlap,TxPert,0.282,0.058,better,*
+de_spearman_lfc,L1000,Unseen pert./cell,chemical,seen-perturbation,0.5,0.021,0.411,0.024,better,Rhaist,0.522,0.022,overlap,ns
+de_spearman_lfc,L1000,Unseen pert.,chemical,other,0.274,0.026,0.138,0.026,better,TxPert,0.262,0.018,overlap,ns
+de_spearman_lfc,L1000,Unseen cell line,chemical,seen-perturbation,0.206,0.11,0.229,0.098,overlap,Rhaist,0.206,0.107,overlap,ns
+de_spearman_lfc,Nadig/Repl.,HepG2,genetic,other,0.656,0.011,0.626,0.013,overlap,TxPert,0.572,0.011,better,***
+de_spearman_lfc,Nadig/Repl.,Jurkat,genetic,other,0.515,0.019,0.405,0.018,better,scGPT,0.481,0.036,overlap,ns
+de_spearman_lfc,Nadig/Repl.,K562,genetic,other,0.534,0.015,0.461,0.015,better,scGPT,0.606,0.022,overlap,ns
+de_spearman_lfc,Nadig/Repl.,RPE1,genetic,other,0.595,0.012,0.557,0.013,overlap,TxPert,0.594,0.009,overlap,ns
+de_spearman_lfc,VCC,Unseen gene KD,genetic,other,0.367,0.018,0.225,0.013,better,scGPT,0.299,0.025,overlap,**
+de_spearman_lfc,Norman,Both genes seen,genetic,other,0.642,0.03,0.434,0.046,better,TxPert,0.58,0.03,overlap,ns
+de_spearman_lfc,Norman,One gene seen,genetic,other,0.499,0.012,0.383,0.019,better,TxPert,0.549,0.014,overlap,ns
+de_spearman_lfc,Norman,Both genes unseen,genetic,other,0.625,0.022,0.557,0.033,overlap,TxPert,0.68,0.035,overlap,ns
+de_spearman_lfc,Parse PBMC,Unseen pert./cell,cytokine,seen-perturbation,0.598,0.023,0.482,0.026,better,Rhaist,0.618,0.019,overlap,ns
+de_spearman_lfc,Parse PBMC,Unseen pert.,cytokine,other,0.435,0.026,0.198,0.028,better,TxPert,0.558,0.031,worse,ns
+de_spearman_lfc,Parse PBMC,Unseen donor,cytokine,seen-perturbation,0.52,0.033,0.468,0.03,overlap,TxPert,0.53,0.037,overlap,ns
+de_spearman_lfc,Parse PBMC,Unseen cell type,cytokine,seen-perturbation,0.587,0.021,0.524,0.026,overlap,TxPert,0.658,0.03,overlap,ns
+de_spearman_lfc,Dong PBMC,Unseen pert./cell,cytokine,seen-perturbation,0.948,0.014,0.519,0.38,overlap,Rhaist,0.966,0.009,overlap,
+de_spearman_lfc,Dong PBMC,Unseen pert.,cytokine,other,0.808,0.071,0.608,0.109,overlap,TxPert,0.788,0.052,overlap,ns
+de_spearman_lfc,Dong PBMC,Unseen donor,cytokine,seen-perturbation,0.868,0.026,0.686,0.105,overlap,Rhaist,0.845,0.028,overlap,*
+de_spearman_lfc,Dong PBMC,Unseen cell type,cytokine,seen-perturbation,0.731,0.064,0.644,0.081,overlap,TxPert,0.693,0.058,overlap,*
+de_spearman_lfc,TISCH2,Within study,clinical,other,0.633,0.02,0.336,0.021,better,C2S,0.322,0.024,better,ns
+de_spearman_lfc,TISCH2,Cross study,clinical,other,0.352,0.028,0.069,0.019,better,C2S,0.326,0.027,overlap,ns
+deg_mmd k=20,Tahoe-100M,Unseen pert./cell,chemical,seen-perturbation,0.073,0.016,0.107,0.015,overlap,Rhaist,0.143,0.029,overlap,***
+deg_mmd k=20,Tahoe-100M,Unseen pert.,chemical,other,0.214,0.035,0.237,0.035,overlap,C2S,0.404,0.046,better,***
+deg_mmd k=20,Tahoe-100M,Unseen mechanism,chemical,other,0.394,0.075,0.452,0.086,overlap,C2S,0.555,0.067,overlap,***
+deg_mmd k=20,Tahoe-100M,Unseen cell line,chemical,seen-perturbation,0.147,0.011,0.148,0.015,overlap,Rhaist,0.157,0.014,overlap,ns
+deg_mmd k=20,EmeraldBay,Unseen pert./cell,chemical,seen-perturbation,0.093,0.013,0.087,0.021,overlap,Rhaist,0.084,0.016,overlap,
+deg_mmd k=20,EmeraldBay,Unseen pert.,chemical,other,0.126,0.015,0.127,0.013,overlap,C2S,0.188,0.033,overlap,
+deg_mmd k=20,EmeraldBay,Unseen mechanism,chemical,other,0.154,0.017,0.146,0.036,overlap,C2S,0.259,0.07,overlap,
+deg_mmd k=20,EmeraldBay,Unseen cell line,chemical,seen-perturbation,0.13,0.014,0.131,0.016,overlap,SE600M,0.282,0.021,better,***
+deg_mmd k=20,SciPlex,Unseen pert./cell,chemical,seen-perturbation,0.138,0.01,0.18,0.014,overlap,Rhaist,0.207,0.03,overlap,***
+deg_mmd k=20,SciPlex,Unseen pert.,chemical,other,0.147,0.014,0.177,0.017,overlap,C2S,0.398,0.02,better,***
+deg_mmd k=20,SciPlex,Unseen mechanism,chemical,other,0.197,0.062,0.218,0.069,overlap,C2S,0.449,0.064,better,***
+deg_mmd k=20,L1000,Unseen pert./cell,chemical,seen-perturbation,3.892,0.069,4.076,0.071,overlap,Rhaist,4.094,0.072,overlap,***
+deg_mmd k=20,L1000,Unseen pert.,chemical,other,3.235,0.063,3.472,0.067,overlap,C2S,3.548,0.067,better,***
+deg_mmd k=20,L1000,Unseen cell line,chemical,seen-perturbation,5.598,0.087,5.783,0.083,overlap,Rhaist,5.679,0.087,overlap,***
+deg_mmd k=20,Nadig/Repl.,HepG2,genetic,other,0.488,0.021,0.689,0.03,better,GEARS,0.802,0.03,better,***
+deg_mmd k=20,Nadig/Repl.,Jurkat,genetic,other,0.357,0.021,0.459,0.025,better,GEARS,0.545,0.023,better,***
+deg_mmd k=20,Nadig/Repl.,K562,genetic,other,0.33,0.013,0.416,0.019,better,GEARS,0.501,0.019,better,***
+deg_mmd k=20,Nadig/Repl.,RPE1,genetic,other,0.497,0.021,0.578,0.025,overlap,C2S,0.83,0.028,better,***
+deg_mmd k=20,VCC,Unseen gene KD,genetic,other,0.662,0.035,0.789,0.039,overlap,GEARS,0.838,0.039,better,***
+deg_mmd k=20,Norman,Both genes seen,genetic,other,0.302,0.03,0.399,0.039,overlap,GEARS,0.554,0.048,better,***
+deg_mmd k=20,Norman,One gene seen,genetic,other,0.393,0.017,0.415,0.017,overlap,GEARS,0.522,0.023,better,***
+deg_mmd k=20,Norman,Both genes unseen,genetic,other,0.37,0.024,0.474,0.042,overlap,GEARS,0.485,0.049,overlap,**
+deg_mmd k=20,Parse PBMC,Unseen pert./cell,cytokine,seen-perturbation,0.162,0.009,0.142,0.013,overlap,Rhaist,0.117,0.008,worse,ns
+deg_mmd k=20,Parse PBMC,Unseen pert.,cytokine,other,0.172,0.01,0.153,0.011,overlap,C2S,0.265,0.012,better,***
+deg_mmd k=20,Parse PBMC,Unseen donor,cytokine,seen-perturbation,0.125,0.008,0.134,0.011,overlap,Rhaist,0.125,0.011,overlap,ns
+deg_mmd k=20,Parse PBMC,Unseen cell type,cytokine,seen-perturbation,0.095,0.005,0.118,0.009,overlap,Rhaist,0.109,0.009,overlap,ns
+deg_mmd k=20,Dong PBMC,Unseen pert./cell,cytokine,seen-perturbation,0.491,0.097,0.406,0.059,overlap,SE600M,0.413,0.101,overlap,ns
+deg_mmd k=20,Dong PBMC,Unseen pert.,cytokine,other,0.288,0.042,0.412,0.065,overlap,C2S,0.586,0.069,better,ns
+deg_mmd k=20,Dong PBMC,Unseen donor,cytokine,seen-perturbation,0.482,0.097,0.468,0.1,overlap,Rhaist,0.441,0.086,overlap,ns
+deg_mmd k=20,Dong PBMC,Unseen cell type,cytokine,seen-perturbation,0.221,0.025,0.2,0.016,overlap,Rhaist,0.203,0.019,overlap,ns
+deg_mmd k=20,TISCH2,Within study,clinical,other,0.972,0.055,1.104,0.059,overlap,C2S,1.108,0.054,overlap,***
+deg_mmd k=20,TISCH2,Cross study,clinical,other,0.999,0.047,0.897,0.049,overlap,C2S,0.916,0.044,overlap,ns
+deg_mmd k=100,Tahoe-100M,Unseen pert./cell,chemical,seen-perturbation,0.056,0.01,0.077,0.008,overlap,Rhaist,0.09,0.015,overlap,***
+deg_mmd k=100,Tahoe-100M,Unseen pert.,chemical,other,0.126,0.019,0.141,0.016,overlap,C2S,0.288,0.028,better,***
+deg_mmd k=100,Tahoe-100M,Unseen mechanism,chemical,other,0.248,0.047,0.294,0.059,overlap,C2S,0.395,0.042,overlap,***
+deg_mmd k=100,Tahoe-100M,Unseen cell line,chemical,seen-perturbation,0.106,0.007,0.108,0.01,overlap,Rhaist,0.115,0.009,overlap,*
+deg_mmd k=100,EmeraldBay,Unseen pert./cell,chemical,seen-perturbation,0.072,0.01,0.079,0.017,overlap,Rhaist,0.067,0.014,overlap,
+deg_mmd k=100,EmeraldBay,Unseen pert.,chemical,other,0.087,0.01,0.093,0.011,overlap,C2S,0.163,0.022,better,
+deg_mmd k=100,EmeraldBay,Unseen mechanism,chemical,other,0.106,0.005,0.113,0.025,overlap,C2S,0.223,0.005,better,
+deg_mmd k=100,EmeraldBay,Unseen cell line,chemical,seen-perturbation,0.104,0.012,0.111,0.013,overlap,C2S,0.243,0.011,better,***
+deg_mmd k=100,SciPlex,Unseen pert./cell,chemical,seen-perturbation,0.105,0.007,0.13,0.009,overlap,Rhaist,0.153,0.026,overlap,***
+deg_mmd k=100,SciPlex,Unseen pert.,chemical,other,0.106,0.009,0.124,0.011,overlap,C2S,0.367,0.015,better,***
+deg_mmd k=100,SciPlex,Unseen mechanism,chemical,other,0.138,0.039,0.144,0.043,overlap,C2S,0.4,0.044,better,***
+deg_mmd k=100,L1000,Unseen pert./cell,chemical,seen-perturbation,3.703,0.067,3.871,0.069,overlap,Rhaist,3.911,0.07,overlap,***
+deg_mmd k=100,L1000,Unseen pert.,chemical,other,3.068,0.062,3.263,0.064,overlap,C2S,3.33,0.065,better,***
+deg_mmd k=100,L1000,Unseen cell line,chemical,seen-perturbation,5.328,0.084,5.476,0.08,overlap,Rhaist,5.391,0.084,overlap,***
+deg_mmd k=100,Nadig/Repl.,HepG2,genetic,other,0.403,0.017,0.538,0.025,better,GEARS,0.64,0.025,better,***
+deg_mmd k=100,Nadig/Repl.,Jurkat,genetic,other,0.277,0.014,0.327,0.02,overlap,GEARS,0.398,0.019,better,***
+deg_mmd k=100,Nadig/Repl.,K562,genetic,other,0.245,0.009,0.292,0.014,better,GEARS,0.351,0.013,better,***
+deg_mmd k=100,Nadig/Repl.,RPE1,genetic,other,0.406,0.015,0.455,0.019,overlap,GEARS,0.657,0.024,better,***
+deg_mmd k=100,VCC,Unseen gene KD,genetic,other,0.335,0.025,0.385,0.029,overlap,GEARS,0.414,0.031,overlap,***
+deg_mmd k=100,Norman,Both genes seen,genetic,other,0.226,0.019,0.238,0.02,overlap,GEARS,0.316,0.03,overlap,**
+deg_mmd k=100,Norman,One gene seen,genetic,other,0.263,0.012,0.269,0.013,overlap,GEARS,0.34,0.017,better,***
+deg_mmd k=100,Norman,Both genes unseen,genetic,other,0.266,0.016,0.333,0.024,overlap,GEARS,0.341,0.028,overlap,**
+deg_mmd k=100,Parse PBMC,Unseen pert./cell,cytokine,seen-perturbation,0.114,0.006,0.113,0.008,overlap,Rhaist,0.089,0.004,worse,ns
+deg_mmd k=100,Parse PBMC,Unseen pert.,cytokine,other,0.123,0.006,0.112,0.007,overlap,C2S,0.222,0.008,better,***
+deg_mmd k=100,Parse PBMC,Unseen donor,cytokine,seen-perturbation,0.1,0.005,0.107,0.006,overlap,Rhaist,0.098,0.006,overlap,ns
+deg_mmd k=100,Parse PBMC,Unseen cell type,cytokine,seen-perturbation,0.079,0.003,0.096,0.005,better,Rhaist,0.088,0.005,overlap,ns
+deg_mmd k=100,Dong PBMC,Unseen pert./cell,cytokine,seen-perturbation,0.421,0.078,0.326,0.066,overlap,SE600M,0.367,0.084,overlap,ns
+deg_mmd k=100,Dong PBMC,Unseen pert.,cytokine,other,0.257,0.034,0.327,0.05,overlap,C2S,0.428,0.048,better,ns
+deg_mmd k=100,Dong PBMC,Unseen donor,cytokine,seen-perturbation,0.389,0.097,0.348,0.093,overlap,Rhaist,0.327,0.088,overlap,ns
+deg_mmd k=100,Dong PBMC,Unseen cell type,cytokine,seen-perturbation,0.18,0.018,0.134,0.009,overlap,Rhaist,0.134,0.01,overlap,ns
+deg_mmd k=100,TISCH2,Within study,clinical,other,0.82,0.052,0.968,0.057,overlap,C2S,0.988,0.052,overlap,***
+deg_mmd k=100,TISCH2,Cross study,clinical,other,0.751,0.044,0.725,0.047,overlap,C2S,0.734,0.041,overlap,ns
+deg_w1 k=20,Tahoe-100M,Unseen pert./cell,chemical,seen-perturbation,1.02,0.043,1.158,0.044,overlap,Rhaist,1.157,0.056,overlap,***
+deg_w1 k=20,Tahoe-100M,Unseen pert.,chemical,other,1.247,0.06,1.336,0.059,overlap,TxPert,1.306,0.056,overlap,*
+deg_w1 k=20,Tahoe-100M,Unseen mechanism,chemical,other,1.516,0.11,1.626,0.124,overlap,MLP,1.52,0.103,overlap,ns
+deg_w1 k=20,Tahoe-100M,Unseen cell line,chemical,seen-perturbation,1.145,0.024,1.155,0.027,overlap,Rhaist,1.148,0.027,overlap,ns
+deg_w1 k=20,EmeraldBay,Unseen pert./cell,chemical,seen-perturbation,1.724,0.199,1.809,0.208,overlap,TxPert,1.809,0.2,overlap,
+deg_w1 k=20,EmeraldBay,Unseen pert.,chemical,other,1.85,0.151,1.927,0.156,overlap,TxPert,1.784,0.135,overlap,
+deg_w1 k=20,EmeraldBay,Unseen mechanism,chemical,other,2.089,0.113,2.128,0.09,overlap,TxPert,2.04,0.203,overlap,
+deg_w1 k=20,EmeraldBay,Unseen cell line,chemical,seen-perturbation,1.645,0.05,1.681,0.05,overlap,TxPert,1.821,0.055,overlap,***
+deg_w1 k=20,SciPlex,Unseen pert./cell,chemical,seen-perturbation,1.055,0.042,1.123,0.049,overlap,Rhaist,1.163,0.056,overlap,***
+deg_w1 k=20,SciPlex,Unseen pert.,chemical,other,1.119,0.046,1.163,0.054,overlap,MLP,1.29,0.06,overlap,***
+deg_w1 k=20,SciPlex,Unseen mechanism,chemical,other,1.181,0.139,1.204,0.149,overlap,MLP,1.346,0.141,overlap,**
+deg_w1 k=20,L1000,Unseen pert./cell,chemical,seen-perturbation,18.885,0.175,22.024,0.199,better,Rhaist,21.577,0.302,better,***
+deg_w1 k=20,L1000,Unseen pert.,chemical,other,18.835,0.185,22.527,0.197,better,MLP,22.695,0.152,better,***
+deg_w1 k=20,L1000,Unseen cell line,chemical,seen-perturbation,23.312,0.433,23.882,0.46,overlap,Rhaist,24.149,0.47,overlap,***
+deg_w1 k=20,Nadig/Repl.,HepG2,genetic,other,2.634,0.052,2.947,0.059,better,TxPert,2.754,0.071,overlap,ns
+deg_w1 k=20,Nadig/Repl.,Jurkat,genetic,other,2.429,0.065,2.564,0.064,overlap,GEARS,2.609,0.064,overlap,***
+deg_w1 k=20,Nadig/Repl.,K562,genetic,other,2.417,0.064,2.509,0.067,overlap,GEARS,2.494,0.068,overlap,*
+deg_w1 k=20,Nadig/Repl.,RPE1,genetic,other,2.533,0.051,2.722,0.056,overlap,TxPert,2.824,0.065,better,***
+deg_w1 k=20,VCC,Unseen gene KD,genetic,other,3.335,0.117,3.425,0.122,overlap,GEARS,3.442,0.122,overlap,***
+deg_w1 k=20,Norman,Both genes seen,genetic,other,2.874,0.115,3.07,0.148,overlap,GEARS,3.362,0.17,overlap,**
+deg_w1 k=20,Norman,One gene seen,genetic,other,2.745,0.065,2.774,0.07,overlap,GEARS,2.934,0.08,overlap,***
+deg_w1 k=20,Norman,Both genes unseen,genetic,other,2.589,0.224,2.77,0.239,overlap,GEARS,2.664,0.214,overlap,ns
+deg_w1 k=20,Parse PBMC,Unseen pert./cell,cytokine,seen-perturbation,6.073,0.112,6.176,0.145,overlap,Rhaist,6.11,0.119,overlap,ns
+deg_w1 k=20,Parse PBMC,Unseen pert.,cytokine,other,6.273,0.122,6.124,0.146,overlap,MLP,6.346,0.13,overlap,ns
+deg_w1 k=20,Parse PBMC,Unseen donor,cytokine,seen-perturbation,5.832,0.119,6.034,0.132,overlap,Rhaist,6.036,0.133,overlap,***
+deg_w1 k=20,Parse PBMC,Unseen cell type,cytokine,seen-perturbation,5.864,0.093,6.176,0.114,overlap,TxPert,6.179,0.089,overlap,***
+deg_w1 k=20,Dong PBMC,Unseen pert./cell,cytokine,seen-perturbation,2.979,0.061,2.352,0.146,worse,TxPert,2.431,0.203,worse,ns
+deg_w1 k=20,Dong PBMC,Unseen pert.,cytokine,other,2.557,0.115,2.676,0.255,overlap,MLP,2.841,0.23,overlap,ns
+deg_w1 k=20,Dong PBMC,Unseen donor,cytokine,seen-perturbation,2.553,0.083,2.276,0.038,worse,Rhaist,2.258,0.047,worse,ns
+deg_w1 k=20,Dong PBMC,Unseen cell type,cytokine,seen-perturbation,2.97,0.162,2.178,0.072,worse,Rhaist,2.185,0.07,worse,ns
+deg_w1 k=20,TISCH2,Within study,clinical,other,6.569,0.09,7.219,0.092,better,C2S,9.142,0.11,better,***
+deg_w1 k=20,TISCH2,Cross study,clinical,other,8.665,0.169,8.322,0.109,overlap,C2S,9.601,0.168,better,ns
+deg_w1 k=100,Tahoe-100M,Unseen pert./cell,chemical,seen-perturbation,2.181,0.077,2.354,0.071,overlap,TxPert,2.178,0.082,overlap,ns
+deg_w1 k=100,Tahoe-100M,Unseen pert.,chemical,other,2.48,0.086,2.563,0.076,overlap,MLP,2.32,0.068,overlap,ns
+deg_w1 k=100,Tahoe-100M,Unseen mechanism,chemical,other,2.878,0.154,3.048,0.192,overlap,MLP,2.714,0.159,overlap,ns
+deg_w1 k=100,Tahoe-100M,Unseen cell line,chemical,seen-perturbation,2.407,0.04,2.403,0.041,overlap,Rhaist,2.378,0.043,overlap,ns
+deg_w1 k=100,EmeraldBay,Unseen pert./cell,chemical,seen-perturbation,3.747,0.354,3.887,0.374,overlap,TxPert,3.45,0.42,overlap,
+deg_w1 k=100,EmeraldBay,Unseen pert.,chemical,other,3.725,0.374,3.866,0.388,overlap,TxPert,3.292,0.347,overlap,
+deg_w1 k=100,EmeraldBay,Unseen mechanism,chemical,other,4.06,0.13,4.12,0.096,overlap,TxPert,3.615,0.134,overlap,
+deg_w1 k=100,EmeraldBay,Unseen cell line,chemical,seen-perturbation,3.521,0.092,3.559,0.087,overlap,TxPert,3.466,0.087,overlap,ns
+deg_w1 k=100,SciPlex,Unseen pert./cell,chemical,seen-perturbation,2.179,0.067,2.229,0.074,overlap,MLP,2.204,0.07,overlap,ns
+deg_w1 k=100,SciPlex,Unseen pert.,chemical,other,2.272,0.072,2.292,0.079,overlap,MLP,2.267,0.076,overlap,ns
+deg_w1 k=100,SciPlex,Unseen mechanism,chemical,other,2.395,0.19,2.369,0.2,overlap,MLP,2.372,0.18,overlap,ns
+deg_w1 k=100,L1000,Unseen pert./cell,chemical,seen-perturbation,35.988,0.302,41.307,0.346,better,Rhaist,41.555,0.661,better,***
+deg_w1 k=100,L1000,Unseen pert.,chemical,other,35.905,0.328,41.47,0.341,better,MLP,43.405,0.247,better,***
+deg_w1 k=100,L1000,Unseen cell line,chemical,seen-perturbation,42.49,0.778,42.931,0.817,overlap,Rhaist,43.749,0.866,overlap,***
+deg_w1 k=100,Nadig/Repl.,HepG2,genetic,other,6.258,0.09,6.772,0.107,better,TxPert,6.515,0.136,overlap,*
+deg_w1 k=100,Nadig/Repl.,Jurkat,genetic,other,5.874,0.092,5.895,0.1,overlap,GEARS,5.981,0.107,overlap,*
+deg_w1 k=100,Nadig/Repl.,K562,genetic,other,5.625,0.087,5.618,0.09,overlap,GEARS,5.585,0.091,overlap,ns
+deg_w1 k=100,Nadig/Repl.,RPE1,genetic,other,5.898,0.075,6.299,0.093,better,GEARS,6.496,0.099,better,***
+deg_w1 k=100,VCC,Unseen gene KD,genetic,other,6.177,0.158,6.038,0.173,overlap,TxPert,5.647,0.179,overlap,ns
+deg_w1 k=100,Norman,Both genes seen,genetic,other,6.031,0.131,5.872,0.155,overlap,TxPert,5.694,0.238,overlap,ns
+deg_w1 k=100,Norman,One gene seen,genetic,other,5.74,0.097,5.688,0.108,overlap,TxPert,5.488,0.132,overlap,ns
+deg_w1 k=100,Norman,Both genes unseen,genetic,other,5.888,0.248,6.029,0.248,overlap,TxPert,5.66,0.249,overlap,ns
+deg_w1 k=100,Parse PBMC,Unseen pert./cell,cytokine,seen-perturbation,15.425,0.245,15.664,0.278,overlap,MLP,14.331,0.258,worse,ns
+deg_w1 k=100,Parse PBMC,Unseen pert.,cytokine,other,15.603,0.243,15.38,0.271,overlap,MLP,13.778,0.226,worse,ns
+deg_w1 k=100,Parse PBMC,Unseen donor,cytokine,seen-perturbation,14.935,0.249,15.196,0.265,overlap,MLP,14.267,0.24,overlap,ns
+deg_w1 k=100,Parse PBMC,Unseen cell type,cytokine,seen-perturbation,15.453,0.174,15.855,0.199,overlap,TxPert,13.742,0.169,worse,ns
+deg_w1 k=100,Dong PBMC,Unseen pert./cell,cytokine,seen-perturbation,6.158,0.332,4.989,0.386,overlap,TxPert,4.526,0.408,worse,ns
+deg_w1 k=100,Dong PBMC,Unseen pert.,cytokine,other,5.566,0.192,5.44,0.359,overlap,TxPert,5.499,0.48,overlap,ns
+deg_w1 k=100,Dong PBMC,Unseen donor,cytokine,seen-perturbation,5.221,0.168,4.625,0.103,worse,TxPert,4.485,0.151,worse,ns
+deg_w1 k=100,Dong PBMC,Unseen cell type,cytokine,seen-perturbation,6.524,0.328,4.849,0.166,worse,Rhaist,4.861,0.163,worse,ns
+deg_w1 k=100,TISCH2,Within study,clinical,other,13.199,0.137,14.452,0.144,better,C2S,17.854,0.178,better,***
+deg_w1 k=100,TISCH2,Cross study,clinical,other,15.826,0.234,15.795,0.173,overlap,C2S,17.896,0.247,better,ns

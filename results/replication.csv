@@ -1,0 +1,28 @@
+claim,where,quote,published,recomputed,lo,hi,replicates
+abstract.cg_nr,Abstract,recovers 49% of the achievable biological signal,0.49,0.4892,0.4881,0.4904,True
+abstract.ms_nr,Abstract,compared with 33% for a population-mean baseline,0.33,0.3271,0.3259,0.3282,True
+abstract.txpert_nr,Abstract,and 31% for the best broad-coverage published model,0.31,0.3082,0.307,0.3093,True
+s2.3.cg_nr_full,§2.3 Data scaling,to 0.489 (Benchmark Score 0.426),0.489,0.4892,0.4881,0.4904,True
+s2.3.cg_bench,§2.3 Data scaling,Benchmark Score 0.426,0.426,0.4257,0.4252,0.4262,True
+s2.3.rhaister_nr,§2.3 Data scaling,Rhaister (Normalized Recovery 0.429 across its 13 ...),0.429,0.4292,0.428,0.4304,True
+s2.3.txpert_bench,§2.3 Data scaling,TxPert (Benchmark Score 0.250),0.25,0.2497,0.2492,0.2502,True
+s2.2.pairwise_wins,§2.2,1.00 pairwise win rate across 146 comparisons,146,146,146,146,True
+s2.2.rh_wins,§2.2,Against Rhaister ... CellGemma wins 10,10,10,10,10,True
+s2.2.rh_ties,§2.2,ties 1 (Parse PBMC unseen donor),1,1,1,1,True
+s2.2.rh_losses,§2.2,and trails on 2 seen-perturbation interpolation splits,2,2,2,2,True
+s2.2.cg_on_rh_set,§2.2,leading Rhaister overall on this subset (50.5% vs. 42.9%),0.505,0.5113,0.5101,0.5126,False
+s2.2.rh_on_rh_set,§2.2,leading Rhaister overall on this subset (50.5% vs. 42.9%),0.429,0.4292,0.428,0.4304,True
+s2.2.cyto_cg,§2.2,CellGemma recovers 48.7% of achievable signal,0.487,0.4868,0.4856,0.488,True
+s2.2.cyto_rh,§2.2,surpassing Rhaister (44.7%),0.447,0.4474,0.4461,0.4486,True
+s2.2.cyto_ms,§2.2,mean shift (37.5%),0.375,0.381,0.3798,0.3822,False
+s2.2.cyto_txpert,§2.2,none of which exceeds 32.5% (TxPert),0.325,0.3254,0.3242,0.3267,True
+s2.2.deg20_cg,§2.2,CellGemma's 32-setting global averages of 0.466 [k=20],0.466,0.4658,0.4614,0.4701,True
+s2.2.deg100_cg,§2.2,... and 0.390 [k=100],0.39,0.3899,0.382,0.3978,True
+s2.2.deg20_rh,§2.2,Rhaister reaches ... 0.516 at k = 20,0.516,0.5161,0.5123,0.5199,True
+s2.2.deg100_rh,§2.2,and 0.448 at k = 100,0.448,0.4485,0.4412,0.4558,True
+s2.2.deg20_cg_on_rh,§2.2,CellGemma outperforms Rhaister on those matched settings (0.563 vs. 0.516 at k = 20,0.563,0.5627,0.5589,0.5666,True
+s2.2.deg100_cg_on_rh,§2.2,and 0.501 vs. 0.448 at k = 100),0.501,0.4381,0.4308,0.4455,False
+s2.2.deg20_bench,§2.2,full 32-setting Benchmark Score (0.818 vs. 0.334 at k = 20,0.818,0.8176,0.8171,0.8181,True
+s2.2.deg20_bench_rh,§2.2,(0.818 vs. 0.334 at k = 20,0.334,0.334,0.3338,0.3342,True
+s2.2.deg100_bench,§2.2,0.865 vs. 0.350 at k = 100),0.865,0.8653,0.8648,0.8658,True
+s2.2.deg100_bench_rh,§2.2,0.865 vs. 0.350 at k = 100),0.35,0.3499,0.3497,0.3501,True

@@ -1,0 +1,15 @@
+{
+  "inputs": {
+    "pdf": "2bc6a2c2274f14bbab0afdad8dfdecb010e6844645d7f0885d92acf4bac69df8",
+    "pdftotext_bbox": "da6b5673b6239a782a5f8acc78512f56df19be214e549547e783a23accd8eb50"
+  },
+  "name": "cellgemma_report",
+  "outputs": {
+    "cellgemma_report.csv": "07756248beb854dc2138e41001bb9883d8d895bf138ebc7c1ffe37433fd870f5"
+  },
+  "schema_version": 1,
+  "tools": {
+    "pdftotext": "pdftotext version 24.02.0",
+    "python": "3.14.7"
+  }
+}
